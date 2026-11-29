@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#EEF4FF">
+  <meta name="description" content="Chatbot konsultasi karier IT yang menjelaskan alasan rekomendasinya. Prototipe UAS Kecerdasan Buatan.">
+  <title>Asisten Karier IT</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232F6BDB'/%3E%3Cpath d='M16 6l2.6 7.4L26 16l-7.4 2.6L16 26l-2.6-7.4L6 16l7.4-2.6z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <a class="skip" href="#composer-input">Lewati ke kolom pesan</a>
+
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9"/><path d="M16 6l2.6 7.4L26 16l-7.4 2.6L16 26l-2.6-7.4L6 16l7.4-2.6z"/></svg>
+        <div>
+          <h1><span class="t-long">Asisten Karier IT</span><span class="t-short">Karier IT</span></h1>
+          <p>Prototipe UAS Kecerdasan Buatan</p>
+        </div>
+      </div>
+      <nav class="actions" aria-label="Aksi">
+        <button type="button" class="btn-quiet" id="btn-petunjuk">Petunjuk</button>
+        <button type="button" class="btn-quiet" id="btn-reset"><span class="lbl-long">Mulai ulang</span><span class="lbl-short">Ulang</span></button>
+        <button type="button" class="btn-quiet only-compact" id="btn-panel" aria-controls="insight" aria-expanded="false">Panel AI</button>
+      </nav>
+    </header>
+
+    <main class="layout">
+      <section class="chat" aria-label="Percakapan">
+        <div class="progress" id="progress" hidden>
+          <div class="progress-text"><span id="progress-label"></span></div>
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Kemajuan konsultasi"><div class="progress-fill" id="progress-fill"></div></div>
+        </div>
+
+        <div class="stream" id="stream" role="log" aria-live="polite" aria-relevant="additions" tabindex="-1">
+          <article class="hero" id="hero">
+            <h2>Karier IT mana yang cocok untukmu?</h2>
+            <p class="hero-lead">Jawab 8 pertanyaan singkat tentang caramu bekerja. Bot mencocokkannya dengan 10 jalur karier dan menunjukkan alasannya di panel penjelasan AI. Kamu juga bisa langsung bertanya soal skill, roadmap, atau tools.</p>
+            <div class="hero-actions">
+              <button type="button" class="btn-primary" id="btn-mulai">Mulai konsultasi</button>
+              <span class="hero-or">atau tanyakan langsung:</span>
+            </div>
+            <div class="chips" id="hero-chips">
+              <button type="button" class="chip" data-kirim="Skill buat backend apa?">Skill buat backend apa?</button>
+              <button type="button" class="chip" data-kirim="Bedanya frontend sama backend">Bedanya frontend sama backend</button>
+              <button type="button" class="chip" data-kirim="Roadmap belajar data analyst">Roadmap belajar data analyst</button>
+              <button type="button" class="chip" data-kirim="Aku bingung pilih karier IT">Aku bingung pilih karier IT</button>
+            </div>
+            <ol class="steps">
+              <li><strong>Jawab pertanyaan.</strong> Beri nilai 1 sampai 5 untuk setiap pertanyaan.</li>
+              <li><strong>Lihat hasil dan alasannya.</strong> Peta minat di panel penjelasan AI membandingkan profilmu dengan tiap karier.</li>
+              <li><strong>Tanya lebih jauh.</strong> Minta roadmap belajar, skill, tools, atau ide portofolio.</li>
+            </ol>
+            <p class="hero-note">Ini prototipe akademik. Hasilnya panduan awal, bukan pengganti konselor karier, dan data karier masih berupa ringkasan.</p>
+          </article>
+        </div>
+
+        <div class="composer-wrap">
+          <div class="quick" id="quick" aria-label="Pilihan cepat"></div>
+          <form class="composer" id="composer" autocomplete="off" novalidate>
+            <label class="sr-only" for="composer-input">Pesan untuk asisten</label>
+            <textarea id="composer-input" rows="1" maxlength="300" placeholder="Tulis pesan, misalnya: skill buat backend apa?" aria-describedby="form-msg counter"></textarea>
+            <span class="counter" id="counter" aria-hidden="true">0/300</span>
+            <button type="submit" class="btn-send" id="send" disabled>Kirim</button>
+          </form>
+          <p class="form-msg" id="form-msg" role="alert"></p>
+        </div>
+      </section>
+
+      <aside class="insight" id="insight" aria-label="Penjelasan AI">
+        <div class="insight-head">
+          <h2>Cara bot berpikir</h2>
+          <button type="button" class="btn-quiet only-compact" id="close-panel">Tutup</button>
+        </div>
+
+        <section class="block" aria-labelledby="h-radar">
+          <h3 id="h-radar">Peta minat</h3>
+          <div class="radar-frame">
+            <svg id="radar" viewBox="0 0 360 330" role="img" aria-label="Peta minat belum terisi"></svg>
+            <p class="radar-empty" id="radar-empty">Mulai konsultasi untuk melihat profilmu terbentuk di sini.</p>
+          </div>
+          <div class="legend" id="legend" hidden></div>
+          <details class="data-detail">
+            <summary>Lihat angka peta minat</summary>
+            <table class="mini-table" id="radar-table"><thead><tr><th scope="col">Atribut</th><th scope="col">Kamu</th><th scope="col" id="th-karier">Karier</th></tr></thead><tbody></tbody></table>
+          </details>
+        </section>
+
+        <section class="block" id="proses" aria-labelledby="h-proses">
+          <h3 id="h-proses">Proses pada pesan terakhir</h3>
+          <div id="proses-isi"><p class="muted">Kirim pesan untuk melihat langkah-langkahnya: preprocessing, pengenalan intent, dan keputusan bot.</p></div>
+        </section>
+
+        <details class="block data-detail" id="raw-detail">
+          <summary>Data mentah (JSON)</summary>
+          <pre id="raw" tabindex="0"></pre>
+        </details>
+      </aside>
+    </main>
+  </div>
+
+  <dialog id="dlg-petunjuk" aria-labelledby="dlg-title">
+    <div class="dlg-body">
+      <h2 id="dlg-title">Petunjuk penggunaan</h2>
+      <h3>Cara memakai</h3>
+      <ul>
+        <li>Ketik <em>mulai konsultasi</em> atau tekan tombol di beranda. Bot mengajukan 8 pertanyaan berskala 1 sampai 5, lalu satu cerita bebas yang boleh dilewati.</li>
+        <li>Di tengah konsultasi, ketik <em>ulang</em> atau tekan Mulai ulang untuk membatalkan.</li>
+        <li>Di luar konsultasi, tanyakan karier tertentu: skill, roadmap, tools, portofolio, sertifikasi, prospek, atau minta perbandingan dua karier. Bot mengingat karier yang terakhir dibahas.</li>
+      </ul>
+      <h3>Bagaimana bot memutuskan</h3>
+      <ul>
+        <li>Pesanmu dibersihkan (huruf kecil, slang, stopword, stemming), lalu dicocokkan dengan contoh kalimat tiap intent memakai TF-IDF dan cosine similarity.</li>
+        <li>Rekomendasi karier dihitung dari kemiripan vektor profilmu dengan vektor 8 atribut tiap karier. Peta minat menggambar vektor itu.</li>
+        <li>Panel Cara bot berpikir menampilkan skor, kata kunci yang cocok, dan alasan keputusan.</li>
+      </ul>
+      <h3>Batasan</h3>
+      <ul>
+        <li>Prototipe akademik; skor kecocokan adalah indeks, bukan penilaian pasti.</li>
+        <li>Data karier bersumber dari O*NET dan BLS (pasar kerja AS) dan sebagian masih ringkasan awal.</li>
+      </ul>
+      <form method="dialog"><button class="btn-primary" id="dlg-tutup">Mengerti</button></form>
+    </div>
+  </dialog>
+
+  <script src="{{ url_for('static', filename='js/app.js') }}" defer></script>
+</body>
+</html>

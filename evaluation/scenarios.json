@@ -1,0 +1,176 @@
+{
+  "_meta": {
+    "versi": "0.1",
+    "catatan": "Jawaban berurutan: logika, mat_stat, visual, ketelitian, komunikasi, keamanan, infrastruktur, data (skala 1-5). 'diharapkan' ditetapkan dari narasi persona SEBELUM menjalankan model, agar evaluasi jujur. Validasi persona sebaiknya dikonfirmasi oleh 2-3 orang yang paham bidangnya. Skenario ke-10 menguji penjaga jawaban seragam, skenario ke-11 menguji pertanyaan pembeda."
+  },
+  "skenario": [
+    {
+      "id": "S1",
+      "narasi": "Suka mendesain tampilan dan berdiskusi, tidak suka matematika.",
+      "jawaban": [
+        2,
+        1,
+        5,
+        3,
+        4,
+        1,
+        1,
+        2
+      ],
+      "diharapkan": "uiux"
+    },
+    {
+      "id": "S2",
+      "narasi": "Suka mengolah data dan menjelaskan temuan ke orang lain.",
+      "jawaban": [
+        2,
+        4,
+        3,
+        4,
+        5,
+        1,
+        1,
+        5
+      ],
+      "diharapkan": "data_analyst"
+    },
+    {
+      "id": "S3",
+      "narasi": "Sangat suka matematika dan model prediksi, kurang peduli tampilan.",
+      "jawaban": [
+        4,
+        5,
+        2,
+        3,
+        2,
+        1,
+        2,
+        5
+      ],
+      "diharapkan": "data_scientist"
+    },
+    {
+      "id": "S4",
+      "narasi": "Tertarik keamanan dan mencari celah, teliti, paham jaringan.",
+      "jawaban": [
+        4,
+        2,
+        1,
+        4,
+        3,
+        5,
+        4,
+        2
+      ],
+      "diharapkan": "cybersecurity"
+    },
+    {
+      "id": "S5",
+      "narasi": "Suka server dan jaringan, tidak tertarik desain.",
+      "jawaban": [
+        3,
+        2,
+        1,
+        4,
+        3,
+        3,
+        5,
+        2
+      ],
+      "diharapkan": "network_cloud_devops"
+    },
+    {
+      "id": "S6",
+      "narasi": "Sangat teliti dan sabar mencari bug, nyaman berkomunikasi.",
+      "jawaban": [
+        3,
+        1,
+        2,
+        5,
+        4,
+        2,
+        1,
+        1
+      ],
+      "diharapkan": "qa_tester"
+    },
+    {
+      "id": "S7",
+      "narasi": "Suka logika dan pemrograman, tidak suka mengatur tampilan.",
+      "jawaban": [
+        5,
+        3,
+        1,
+        4,
+        2,
+        2,
+        3,
+        3
+      ],
+      "diharapkan": "backend"
+    },
+    {
+      "id": "S8",
+      "narasi": "Suka coding sekaligus membangun tampilan web.",
+      "jawaban": [
+        4,
+        1,
+        4,
+        4,
+        3,
+        1,
+        1,
+        2
+      ],
+      "diharapkan": "frontend"
+    },
+    {
+      "id": "S9",
+      "narasi": "Suka membantu orang dan mengurus perangkat, komunikasi sangat baik.",
+      "jawaban": [
+        2,
+        1,
+        1,
+        3,
+        5,
+        2,
+        4,
+        1
+      ],
+      "diharapkan": "it_support_sysadmin"
+    },
+    {
+      "id": "S10",
+      "narasi": "Menjawab 3 untuk semua pertanyaan (tidak ada preferensi jelas).",
+      "jawaban": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "diharapkan": "klarifikasi"
+    },
+    {
+      "id": "S11",
+      "narasi": "Suka coding dan UI, memilih aplikasi HP pada pertanyaan pembeda.",
+      "jawaban": [
+        4,
+        1,
+        3,
+        3,
+        2,
+        1,
+        1,
+        2
+      ],
+      "pembeda": {
+        "frontend|mobile": "mobile"
+      },
+      "diharapkan": "mobile"
+    }
+  ]
+}

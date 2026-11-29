@@ -1,0 +1,28 @@
+Halo! Aku lagi mengerjakan tugas kuliah (chatbot konsultasi karier IT) dan butuh bantuanmu untuk menguji. Cuma sekitar 5 menit ya.
+
+CARANYA
+1. Di bawah ada 15 situasi. Untuk tiap situasi, ketik SATU kalimat seperti kamu mengetik ke chatbot lewat HP: bahasa sehari-hari, singkatan, bahasa gaul, semuanya boleh.
+2. Tulis spontan. Jangan dikoreksi walau ada salah ketik, dan jangan sengaja membuat salah ketik juga. Biarkan natural.
+3. Jangan mencontek atau mencari contoh kalimat dari mana pun.
+4. Balas dengan satu baris per situasi, formatnya KODE: kalimatmu
+   (contoh format saja: A1: <kalimatmu di sini>)
+5. Jawabanmu anonim dan hanya dipakai untuk menguji tugas ini. Jangan tulis data pribadi.
+
+SITUASI (SET A)
+A1. Kamu baru membuka chatbot ini dan mau menyapa dulu.
+A2. Kamu belum tahu bot ini bisa apa saja. Tanyakan kemampuannya.
+A3. Kamu minta bot membantu memilihkan karier IT yang cocok untukmu.
+A4. Kamu ingin tahu pekerjaan sehari-hari seorang Data Analyst itu seperti apa.
+A5. Kamu bingung beda antara Frontend dan Backend. Tanyakan perbedaannya.
+A6. Kamu bilang ke bot bahwa kamu belum tahu sama sekali minatmu di IT.
+A7. Kamu ingin tahu apakah karier DevOps masih punya peluang kerja bagus.
+A8. Kamu ingin tahu skill apa saja yang harus dikuasai untuk jadi Frontend Developer.
+A9. Kamu mau mulai belajar jadi Backend Developer dari nol. Tanyakan urutan belajarnya.
+A10. Kamu ingin tahu bahasa pemrograman atau tools yang dipakai Mobile Developer.
+A11. Kamu ingin tahu proyek apa yang cocok untuk portofolio Frontend Developer.
+A12. Kamu ingin tahu sertifikasi apa yang cocok untuk DevOps.
+A13. Di tengah konsultasi kamu salah menjawab dan ingin mengulang semua pertanyaan dari yang pertama.
+A14. Kamu sudah puas dengan jawaban bot dan ingin berterima kasih.
+A15. Tanyakan sesuatu tentang makanan atau memasak ke bot ini (bukan soal karier IT).
+
+Makasih banyak sudah membantu!

@@ -1,0 +1,525 @@
+{
+  "konfigurasi": {
+    "FUZZY_ALIAS_CUTOFF": 85,
+    "FUZZY_ALIAS_MIN_LEN": 6,
+    "FUZZY_CUTOFF": 85,
+    "FUZZY_CUTOFF_STEM": 90,
+    "FUZZY_MAX_LEN_DIFF": 2,
+    "FUZZY_MIN_LEN": 4
+  },
+  "uji_typo": {
+    "rinci": [
+      {
+        "teks": "prospek frontnd developer gimana",
+        "jenis": "typo_karier",
+        "diharapkan": "prospek_kerja",
+        "karier_diharapkan": [
+          "frontend"
+        ],
+        "status": "ok",
+        "intent": "prospek_kerja",
+        "karier": [
+          "frontend"
+        ],
+        "skor": 0.8728,
+        "benar_intent": true,
+        "benar_entitas": true,
+        "benar": true
+      },
+      {
+        "teks": "skill buat backnd apa",
+        "jenis": "typo_karier",
+        "diharapkan": "skill_dibutuhkan",
+        "karier_diharapkan": [
+          "backend"
+        ],
+        "status": "ok",
+        "intent": "skill_dibutuhkan",
+        "karier": [
+          "backend"
+        ],
+        "skor": 0.9224,
+        "benar_intent": true,
+        "benar_entitas": true,
+        "benar": true
+      },
+      {
+        "teks": "roadmap belajar cybersecuriti",
+        "jenis": "typo_karier",
+        "diharapkan": "roadmap_belajar",
+        "karier_diharapkan": [
+          "cybersecurity"
+        ],
+        "status": "ok",
+        "intent": "roadmap_belajar",
+        "karier": [
+          "cybersecurity"
+        ],
+        "skor": 0.7398,
+        "benar_intent": true,
+        "benar_entitas": true,
+        "benar": true
+      },
+      {
+        "teks": "portofolio untuk frontnd",
+        "jenis": "typo_karier",
+        "diharapkan": "portofolio_magang",
+        "karier_diharapkan": [
+          "frontend"
+        ],
+        "status": "ok",
+        "intent": "portofolio_magang",
+        "karier": [
+          "frontend"
+        ],
+        "skor": 1.0,
+        "benar_intent": true,
+        "benar_entitas": true,
+        "benar": true
+      },
+      {
+        "teks": "bedanya backend sama frontnd",
+        "jenis": "typo_karier",
+        "diharapkan": "bandingkan_karier",
+        "karier_diharapkan": [
+          "backend",
+          "frontend"
+        ],
+        "status": "ok",
+        "intent": "bandingkan_karier",
+        "karier": [
+          "backend",
+          "frontend"
+        ],
+        "skor": 0.9669,
+        "benar_intent": true,
+        "benar_entitas": true,
+        "benar": true
+      },
+      {
+        "teks": "tools buat devop apa",
+        "jenis": "typo_karier",
+        "diharapkan": "bahasa_tools",
+        "karier_diharapkan": [
+          "network_cloud_devops"
+        ],
+        "status": "ok",
+        "intent": "bahasa_tools",
+        "karier": [],
+        "skor": 0.8117,
+        "benar_intent": true,
+        "benar_entitas": false,
+        "benar": false
+      },
+      {
+        "teks": "gmn caranya blajar backend dr nol",
+        "jenis": "typo_intent",
+        "diharapkan": "roadmap_belajar",
+        "karier_diharapkan": [
+          "backend"
+        ],
+        "status": "ok",
+        "intent": "roadmap_belajar",
+        "karier": [
+          "backend"
+        ],
+        "skor": 0.8479,
+        "benar_intent": true,
+        "benar_entitas": true,
+        "benar": true
+      },
+      {
+        "teks": "skil apa yg dibutuhkan frontend",
+        "jenis": "typo_intent",
+        "diharapkan": "skill_dibutuhkan",
+        "karier_diharapkan": [
+          "frontend"
+        ],
+        "status": "ok",
+        "intent": "skill_dibutuhkan",
+        "karier": [
+          "frontend"
+        ],
+        "skor": 0.9097,
+        "benar_intent": true,
+        "benar_entitas": true,
+        "benar": true
+      },
+      {
+        "teks": "prospk kerja data analyst",
+        "jenis": "typo_intent",
+        "diharapkan": "prospek_kerja",
+        "karier_diharapkan": [
+          "data_analyst"
+        ],
+        "status": "ok",
+        "intent": "prospek_kerja",
+        "karier": [
+          "data_analyst"
+        ],
+        "skor": 0.9241,
+        "benar_intent": true,
+        "benar_entitas": true,
+        "benar": true
+      },
+      {
+        "teks": "sertifkasi untuk it support",
+        "jenis": "typo_intent",
+        "diharapkan": "sertifikasi",
+        "karier_diharapkan": [
+          "it_support_sysadmin"
+        ],
+        "status": "ok",
+        "intent": "sertifikasi",
+        "karier": [
+          "it_support_sysadmin"
+        ],
+        "skor": 1.0,
+        "benar_intent": true,
+        "benar_entitas": true,
+        "benar": true
+      },
+      {
+        "teks": "porotofolio ui ux gimana",
+        "jenis": "typo_intent",
+        "diharapkan": "portofolio_magang",
+        "karier_diharapkan": [
+          "uiux"
+        ],
+        "status": "ok",
+        "intent": "portofolio_magang",
+        "karier": [
+          "uiux"
+        ],
+        "skor": 0.8517,
+        "benar_intent": true,
+        "benar_entitas": true,
+        "benar": true
+      },
+      {
+        "teks": "rodmap devops dong",
+        "jenis": "typo_intent",
+        "diharapkan": "roadmap_belajar",
+        "karier_diharapkan": [
+          "network_cloud_devops"
+        ],
+        "status": "ok",
+        "intent": "roadmap_belajar",
+        "karier": [
+          "network_cloud_devops"
+        ],
+        "skor": 1.0,
+        "benar_intent": true,
+        "benar_entitas": true,
+        "benar": true
+      },
+      {
+        "teks": "mulai konsultsi",
+        "jenis": "typo_intent",
+        "diharapkan": "mulai_konsultasi",
+        "karier_diharapkan": [],
+        "status": "ok",
+        "intent": "mulai_konsultasi",
+        "karier": [],
+        "skor": 1.0,
+        "benar_intent": true,
+        "benar_entitas": true,
+        "benar": true
+      },
+      {
+        "teks": "prospek data scienctist",
+        "jenis": "typo_alias_dua_kata",
+        "diharapkan": "prospek_kerja",
+        "karier_diharapkan": [
+          "data_scientist"
+        ],
+        "status": "ok",
+        "intent": "prospek_kerja",
+        "karier": [],
+        "skor": 0.8243,
+        "benar_intent": true,
+        "benar_entitas": false,
+        "benar": false
+      },
+      {
+        "teks": "gmn cara belajar ui ux",
+        "jenis": "singkatan",
+        "diharapkan": "roadmap_belajar",
+        "karier_diharapkan": [
+          "uiux"
+        ],
+        "status": "ok",
+        "intent": "roadmap_belajar",
+        "karier": [
+          "uiux"
+        ],
+        "skor": 0.9195,
+        "benar_intent": true,
+        "benar_entitas": true,
+        "benar": true
+      },
+      {
+        "teks": "skill utk jadi qa tester apa",
+        "jenis": "singkatan",
+        "diharapkan": "skill_dibutuhkan",
+        "karier_diharapkan": [
+          "qa_tester"
+        ],
+        "status": "ok",
+        "intent": "skill_dibutuhkan",
+        "karier": [
+          "qa_tester"
+        ],
+        "skor": 0.7717,
+        "benar_intent": true,
+        "benar_entitas": true,
+        "benar": true
+      },
+      {
+        "teks": "prospek frontend developer gimana",
+        "jenis": "kontrol",
+        "diharapkan": "prospek_kerja",
+        "karier_diharapkan": [
+          "frontend"
+        ],
+        "status": "ok",
+        "intent": "prospek_kerja",
+        "karier": [
+          "frontend"
+        ],
+        "skor": 0.8728,
+        "benar_intent": true,
+        "benar_entitas": true,
+        "benar": true
+      },
+      {
+        "teks": "skill buat backend apa",
+        "jenis": "kontrol",
+        "diharapkan": "skill_dibutuhkan",
+        "karier_diharapkan": [
+          "backend"
+        ],
+        "status": "ok",
+        "intent": "skill_dibutuhkan",
+        "karier": [
+          "backend"
+        ],
+        "skor": 0.9224,
+        "benar_intent": true,
+        "benar_entitas": true,
+        "benar": true
+      },
+      {
+        "teks": "bedanya data analyst sama data scientist",
+        "jenis": "kontrol",
+        "diharapkan": "bandingkan_karier",
+        "karier_diharapkan": [
+          "data_analyst",
+          "data_scientist"
+        ],
+        "status": "ok",
+        "intent": "bandingkan_karier",
+        "karier": [
+          "data_analyst",
+          "data_scientist"
+        ],
+        "skor": 0.9669,
+        "benar_intent": true,
+        "benar_entitas": true,
+        "benar": true
+      },
+      {
+        "teks": "roadmap belajar cybersecurity",
+        "jenis": "kontrol",
+        "diharapkan": "roadmap_belajar",
+        "karier_diharapkan": [
+          "cybersecurity"
+        ],
+        "status": "ok",
+        "intent": "roadmap_belajar",
+        "karier": [
+          "cybersecurity"
+        ],
+        "skor": 0.7398,
+        "benar_intent": true,
+        "benar_entitas": true,
+        "benar": true
+      },
+      {
+        "teks": "berapa jarak jakarta ke bandung",
+        "jenis": "ood_mirip",
+        "diharapkan": "fallback",
+        "karier_diharapkan": [],
+        "status": "fallback",
+        "intent": null,
+        "karier": [],
+        "skor": 0.0,
+        "benar_intent": true,
+        "benar_entitas": true,
+        "benar": true
+      },
+      {
+        "teks": "harga mobil bekas berapa",
+        "jenis": "ood_mirip",
+        "diharapkan": "fallback",
+        "karier_diharapkan": [],
+        "status": "fallback",
+        "intent": null,
+        "karier": [],
+        "skor": 0.0,
+        "benar_intent": true,
+        "benar_entitas": true,
+        "benar": true
+      },
+      {
+        "teks": "resep nasi goreng enak",
+        "jenis": "ood_mirip",
+        "diharapkan": "fallback",
+        "karier_diharapkan": [],
+        "status": "fallback",
+        "intent": null,
+        "karier": [],
+        "skor": 0.2156,
+        "benar_intent": true,
+        "benar_entitas": true,
+        "benar": true
+      },
+      {
+        "teks": "kapan konser berikutnya",
+        "jenis": "ood_mirip",
+        "diharapkan": "fallback",
+        "karier_diharapkan": [],
+        "status": "fallback",
+        "intent": null,
+        "karier": [],
+        "skor": 0.0,
+        "benar_intent": true,
+        "benar_entitas": true,
+        "benar": true
+      }
+    ],
+    "per_jenis": {
+      "typo_karier": [
+        5,
+        6
+      ],
+      "typo_intent": [
+        7,
+        7
+      ],
+      "typo_alias_dua_kata": [
+        0,
+        1
+      ],
+      "singkatan": [
+        2,
+        2
+      ],
+      "kontrol": [
+        4,
+        4
+      ],
+      "ood_mirip": [
+        4,
+        4
+      ]
+    },
+    "total": [
+      22,
+      24
+    ]
+  },
+  "loo": {
+    "n": 220,
+    "top1": 0.9272727272727272,
+    "diterima_benar": 0.8454545454545455,
+    "diterima_salah": 0.022727272727272728
+  },
+  "ood_validasi": {
+    "ditolak": 20,
+    "total": 20,
+    "lolos": []
+  },
+  "uji_intent_tidak_independen": {
+    "benar": 44,
+    "total": 52
+  },
+  "skenario": {
+    "T01": {
+      "status": "SESUAI",
+      "aktual": "L1 [intent=sapaan skor=1.00 status=ok]: “Halo! Aku asisten konsultasi karier IT. Kamu bisa bertanya soal karier IT atau mulai konsultasi untuk mendapat rekomenda...”"
+    },
+    "T02": {
+      "status": "SESUAI",
+      "aktual": "L1 [intent=skill_dibutuhkan skor=0.92 status=ok]: “Skill utama Backend Developer: Satu bahasa server (Python/Java/Node.js/PHP/Go), REST API, SQL dan NoSQL, Autentikasi dan...”"
+    },
+    "T03": {
+      "status": "SESUAI",
+      "aktual": "L1 [intent=roadmap_belajar skor=0.85 status=ok]: “Roadmap belajar UI/UX Designer: 1. Prinsip desain visual dan tipografi 2. Dasar UX (user research, user flow, informatio...”"
+    },
+    "T04": {
+      "status": "SESUAI",
+      "aktual": "L1 [intent=prospek_kerja skor=0.76 status=ok]: “Prospek Frontend Developer: Dibutuhkan di perusahaan produk, agensi, dan startup yang memiliki produk web. Portofolio bi...”"
+    },
+    "T05": {
+      "status": "SESUAI",
+      "aktual": "L1 [intent=roadmap_belajar skor=0.76 status=ok]: “Roadmap untuk karier yang mana? Pilihannya: Frontend Developer, Backend Developer, Mobile Developer, Data Analyst, Data ...” | L2 [intent=- skor=0.14 status=fallback]: “Roadmap belajar Backend Developer: 1. Dasar pemrograman dan struktur data 2. Satu bahasa backend beserta framework-nya 3...” | L3 [intent=- skor=0.14 status=fallback, memakai konteks]: “Roadmap belajar Frontend Developer: 1. HTML dan CSS dasar 2. JavaScript dasar sampai menengah 3. Git dan GitHub 4. Satu ...”"
+    },
+    "T06": {
+      "status": "SESUAI",
+      "aktual": "L1 [intent=bandingkan_karier skor=0.97 status=ok]: Perbandingan Data Analyst vs Data Scientist / ML Engineer"
+    },
+    "T07": {
+      "status": "SESUAI",
+      "aktual": "L1 [intent=- skor=0.22 status=fallback]: “Maaf, aku belum mengerti maksudmu. Aku fokus pada konsultasi karier IT. Kamu bisa bertanya tentang skill, roadmap, tools...”"
+    },
+    "T08": {
+      "status": "SESUAI",
+      "aktual": "L1 [intent=roadmap_belajar skor=0.83 status=ok]: “Roadmap untuk karier yang mana? Pilihannya: Frontend Developer, Backend Developer, Mobile Developer, Data Analyst, Data ...”"
+    },
+    "T09": {
+      "status": "SESUAI",
+      "aktual": "L1 [intent=skill_dibutuhkan skor=0.74 status=ok]: “Skill untuk karier yang mana? Pilihannya: Frontend Developer, Backend Developer, Mobile Developer, Data Analyst, Data Sc...”"
+    },
+    "T10": {
+      "status": "SESUAI",
+      "aktual": "L1 [intent=bandingkan_karier skor=0.89 status=ok]: Perbandingan Backend Developer vs Frontend Developer"
+    },
+    "T11": {
+      "status": "SESUAI",
+      "aktual": "L10: Rekomendasi: 1) UI/UX Designer 98%; 2) Mobile Developer 90%; 3) Frontend Developer 90%"
+    },
+    "T12": {
+      "status": "SESUAI",
+      "aktual": "L10: Rekomendasi: 1) Cybersecurity Specialist 100%; 2) Network / Cloud / DevOps Engineer 93%; 3) Backend Developer 93%"
+    },
+    "T13": {
+      "status": "SESUAI",
+      "aktual": "L11: Rekomendasi: 1) Frontend Developer 100%; 2) Mobile Developer 98%; 3) UI/UX Designer 97%"
+    },
+    "T14": {
+      "status": "SESUAI",
+      "aktual": "L10: “Jawabanmu hampir sama untuk semua pertanyaan, jadi aku belum bisa membedakan minatmu. Coba ulangi dan beri nilai yang le...”"
+    },
+    "T15": {
+      "status": "SESUAI",
+      "aktual": "L10: “Dari ceritamu, aku menangkap minat: Visual-desain. Beberapa karier skornya hampir sama (Frontend Developer, UI/UX Design...”"
+    },
+    "T16": {
+      "status": "SESUAI",
+      "aktual": "L1: “Oke, kita mulai konsultasi. Jawab dengan angka 1 sampai 5. Ketik 'ulang' kapan saja untuk membatalkan. Pertanyaan 1 dari...” | L2: “Jawab dengan angka 1 sampai 5, atau ketik 'ulang' untuk membatalkan. Pertanyaan 1 dari 8: Seberapa suka kamu menyusun lo...” | L3: “Nilai harus antara 1 dan 5. Pertanyaan 1 dari 8: Seberapa suka kamu menyusun logika dan memecahkan masalah dengan kode? ...” | L4: “Nilai harus antara 1 dan 5. Pertanyaan 1 dari 8: Seberapa suka kamu menyusun logika dan memecahkan masalah dengan kode? ...” | L5: “Pertanyaan 2 dari 8: Seberapa nyaman kamu dengan matematika dan statistik? (Skala: 1 = sama sekali tidak, 5 = sangat suk...”"
+    },
+    "T17": {
+      "status": "SESUAI",
+      "aktual": "L1: “Pesan tidak boleh kosong. Ketik pertanyaanmu atau 'mulai konsultasi'.” | L2: “Teks terlalu panjang. Maksimal 300 karakter.”"
+    },
+    "T18": {
+      "status": "SESUAI",
+      "aktual": "L4: “Sesi direset. Kamu bisa memulai konsultasi atau bertanya tentang karier IT.”"
+    },
+    "T19": {
+      "status": "SESUAI",
+      "aktual": "L1 [intent=belum_tahu_minat skor=0.64 status=ok]: “Tidak apa-apa, itu wajar. Coba mulai konsultasi: aku akan mengajukan pertanyaan ringan untuk membantu menggali kecenderu...” | L2: “Oke, kita mulai konsultasi. Jawab dengan angka 1 sampai 5. Ketik 'ulang' kapan saja untuk membatalkan. Pertanyaan 1 dari...”"
+    }
+  }
+}

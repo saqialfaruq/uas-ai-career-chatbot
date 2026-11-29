@@ -1,0 +1,16 @@
+{
+  "_meta": {
+    "versi": "0.1",
+    "catatan": "Kata kunci dicocokkan setelah preprocessing (case folding, normalisasi slang). Pencocokan boleh memakai fuzzy matching untuk typo. Daftar ini awal dan akan dikembangkan setelah pengujian."
+  },
+  "atribut": {
+    "logika": ["logika", "algoritma", "coding", "ngoding", "kode", "pemrograman", "programming", "problem solving", "memecahkan masalah", "puzzle"],
+    "mat_stat": ["matematika", "statistik", "probabilitas", "hitungan", "angka", "aljabar", "rumus", "kalkulus", "prediksi"],
+    "visual": ["desain", "tampilan", "warna", "visual", "gambar", "kreatif", "ui", "ux", "figma", "layout", "estetik", "ilustrasi", "animasi"],
+    "ketelitian": ["teliti", "detail", "rapi", "bug", "error", "cek ulang", "testing", "uji", "sabar", "cari kesalahan"],
+    "komunikasi": ["komunikasi", "tim", "kerja sama", "presentasi", "diskusi", "ngobrol", "berbicara", "membantu orang", "bantu orang", "kolaborasi"],
+    "keamanan": ["keamanan", "hacker", "hacking", "pentest", "ctf", "enkripsi", "kriptografi", "peretasan", "celah", "malware", "privasi"],
+    "infrastruktur": ["server", "jaringan", "network", "cloud", "linux", "hardware", "router", "deploy", "docker", "infrastruktur"],
+    "data": ["data", "analisis", "dashboard", "grafik", "excel", "sql", "pola", "laporan", "visualisasi data", "machine learning"]
+  }
+}

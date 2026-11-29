@@ -1,0 +1,15 @@
+{
+  "_meta": {
+    "versi": "0.1",
+    "catatan": "Data VALIDASI untuk kalibrasi ambang fallback (kalimat di luar topik). Terpisah dari data latih (intents.json) dan data uji (test_set.json). Kalibrasi ambang hanya boleh memakai berkas ini dan validasi leave-one-out pada data latih, TIDAK memakai data uji."
+  },
+  "di_luar_topik": [
+    "hari ini hujan ga ya", "cara membuat kopi susu enak", "siapa pemenang piala dunia terakhir",
+    "rekomendasi film seru weekend ini", "harga kos dekat kampus berapa", "bagaimana cara menghitung luas lingkaran",
+    "aku lagi sedih banget hari ini", "tolong terjemahkan kalimat ini ke bahasa inggris", "berapa jarak jakarta ke bandung",
+    "jadwal kereta ke surabaya", "apa ibu kota jepang", "cara menanam cabai di pot",
+    "lagu terbaru yang lagi viral", "bantu aku bikin puisi cinta", "obat sakit kepala yang aman apa",
+    "kapan libur nasional berikutnya", "cara daftar bpjs online", "tips diet sehat",
+    "siapa yang menemukan lampu", "xyzabc 123"
+  ]
+}

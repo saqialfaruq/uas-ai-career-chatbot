@@ -1,0 +1,127 @@
+{
+  "_meta": {
+    "versi": "0.1",
+    "catatan": "Dipicu ketika dua atau lebih karier teratas selisih skornya kurang dari AMBIGUITY_MARGIN_CAREER dan ada pasangan di antara mereka yang tercantum di bawah. Jawaban pengguna menambah bonus skor (DIFFERENTIATOR_BONUS) ke karier yang dipilih. Pasangan ditentukan dari kemiripan vektor (evaluation/check_career_similarity.py) dan harus dihitung ulang bila skor karier berubah. Versi 0.2: ditambah mobile|uiux dan frontend|backend setelah skor final mengubah kemiripan antar karier."
+  },
+  "pasangan": [
+    {
+      "karier": [
+        "frontend",
+        "mobile"
+      ],
+      "pertanyaan": "Kamu lebih tertarik membuat aplikasi yang dibuka di browser (web) atau aplikasi yang dipasang di HP?",
+      "opsi": [
+        {
+          "label": "Web (browser)",
+          "pilih": "frontend"
+        },
+        {
+          "label": "Aplikasi HP",
+          "pilih": "mobile"
+        }
+      ]
+    },
+    {
+      "karier": [
+        "network_cloud_devops",
+        "it_support_sysadmin"
+      ],
+      "pertanyaan": "Kamu lebih suka membangun dan mengotomatiskan infrastruktur, atau membantu pengguna dan menjaga perangkat kantor tetap berjalan?",
+      "opsi": [
+        {
+          "label": "Membangun dan mengotomatiskan infrastruktur",
+          "pilih": "network_cloud_devops"
+        },
+        {
+          "label": "Membantu pengguna dan merawat perangkat",
+          "pilih": "it_support_sysadmin"
+        }
+      ]
+    },
+    {
+      "karier": [
+        "data_analyst",
+        "data_scientist"
+      ],
+      "pertanyaan": "Kamu lebih tertarik menjelaskan data untuk keputusan bisnis (laporan dan dashboard), atau membangun model prediksi dengan machine learning?",
+      "opsi": [
+        {
+          "label": "Laporan dan dashboard untuk keputusan bisnis",
+          "pilih": "data_analyst"
+        },
+        {
+          "label": "Model prediksi dan machine learning",
+          "pilih": "data_scientist"
+        }
+      ]
+    },
+    {
+      "karier": [
+        "frontend",
+        "uiux"
+      ],
+      "pertanyaan": "Kamu lebih suka merancang tampilan dan alur pengguna (tanpa harus coding), atau mewujudkan tampilan itu dengan kode?",
+      "opsi": [
+        {
+          "label": "Merancang tampilan dan alur pengguna",
+          "pilih": "uiux"
+        },
+        {
+          "label": "Mewujudkannya dengan kode",
+          "pilih": "frontend"
+        }
+      ]
+    },
+    {
+      "karier": [
+        "cybersecurity",
+        "network_cloud_devops"
+      ],
+      "pertanyaan": "Kamu lebih tertarik mencari celah dan melindungi sistem dari serangan, atau membangun dan menjaga infrastrukturnya tetap andal?",
+      "opsi": [
+        {
+          "label": "Mencari celah dan melindungi dari serangan",
+          "pilih": "cybersecurity"
+        },
+        {
+          "label": "Membangun dan menjaga infrastruktur",
+          "pilih": "network_cloud_devops"
+        }
+      ]
+    },
+    {
+      "karier": [
+        "mobile",
+        "uiux"
+      ],
+      "pertanyaan": "Kamu lebih suka merancang pengalaman dan tampilan aplikasi (tanpa harus coding), atau membangun aplikasi HP itu dengan kode?",
+      "opsi": [
+        {
+          "label": "Merancang pengalaman dan tampilan",
+          "pilih": "uiux"
+        },
+        {
+          "label": "Membangun aplikasi HP dengan kode",
+          "pilih": "mobile"
+        }
+      ]
+    },
+    {
+      "karier": [
+        "frontend",
+        "backend"
+      ],
+      "pertanyaan": "Kamu lebih suka membangun bagian yang dilihat pengguna (tampilan dan interaksi), atau logika dan data di balik layar?",
+      "opsi": [
+        {
+          "label": "Tampilan dan interaksi",
+          "pilih": "frontend"
+        },
+        {
+          "label": "Logika dan data di balik layar",
+          "pilih": "backend"
+        }
+      ]
+    }
+  ]
+}

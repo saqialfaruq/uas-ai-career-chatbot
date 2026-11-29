@@ -1,0 +1,36 @@
+{
+  "_meta": {
+    "versi": "0.1",
+    "catatan": "Jawaban pengguna memakai skala 1-5 dan langsung menjadi nilai atribut vektor pengguna (tanpa 0, agar vektor tidak nol). Urutan atribut harus sama dengan data/careers.json -> _meta.urutan_atribut."
+  },
+  "skala": [
+    {"nilai": 1, "label": "Sama sekali tidak"},
+    {"nilai": 2, "label": "Kurang"},
+    {"nilai": 3, "label": "Biasa saja"},
+    {"nilai": 4, "label": "Suka"},
+    {"nilai": 5, "label": "Sangat suka"}
+  ],
+  "pertanyaan": [
+    {"id": "q1", "atribut": "logika", "teks": "Seberapa suka kamu menyusun logika dan memecahkan masalah dengan kode?"},
+    {"id": "q2", "atribut": "mat_stat", "teks": "Seberapa nyaman kamu dengan matematika dan statistik?"},
+    {"id": "q3", "atribut": "visual", "teks": "Seberapa suka kamu mengatur tampilan, warna, dan pengalaman pengguna?"},
+    {"id": "q4", "atribut": "ketelitian", "teks": "Seberapa sabar kamu mencari kesalahan kecil atau bug?"},
+    {"id": "q5", "atribut": "komunikasi", "teks": "Seberapa nyaman kamu berdiskusi dan bekerja dengan banyak orang?"},
+    {"id": "q6", "atribut": "keamanan", "teks": "Seberapa tertarik kamu pada keamanan sistem dan mencari celahnya?"},
+    {"id": "q7", "atribut": "infrastruktur", "teks": "Seberapa tertarik kamu pada server, jaringan, dan perangkat?"},
+    {"id": "q8", "atribut": "data", "teks": "Seberapa suka kamu mengolah data dan mencari pola di dalamnya?"}
+  ],
+  "teks_bebas": {
+    "prompt": "Kalau mau, ceritakan dengan kalimatmu sendiri apa yang kamu suka (misalnya: 'aku suka bikin tampilan web'). Aku akan memakainya untuk menyesuaikan profilmu.",
+    "bobot_per_kata_kunci": 1,
+    "batas_maksimum_tambahan_per_atribut": 2
+  },
+  "validasi": {
+    "nilai_minimum": 1,
+    "nilai_maksimum": 5,
+    "panjang_teks_maksimum": 300,
+    "pesan_kosong": "Jawaban tidak boleh kosong. Pilih nilai 1 sampai 5.",
+    "pesan_di_luar_rentang": "Nilai harus antara 1 dan 5.",
+    "pesan_terlalu_panjang": "Teks terlalu panjang. Maksimal 300 karakter."
+  }
+}

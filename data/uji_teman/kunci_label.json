@@ -1,0 +1,375 @@
+{
+  "_meta": {
+    "versi": "0.1",
+    "set_tersegel": "C",
+    "catatan": "HANYA UNTUK PEMILIK PROYEK. Jangan kirim berkas ini ke teman. Set tersegel (C) dipakai sebagai uji akhir: detail kesalahannya tidak ditampilkan sebelum perbaikan sistem selesai."
+  },
+  "kartu": [
+    {
+      "kode": "A1",
+      "set": "A",
+      "intent": "sapaan",
+      "karier": [],
+      "situasi": "Kamu baru membuka chatbot ini dan mau menyapa dulu."
+    },
+    {
+      "kode": "A2",
+      "set": "A",
+      "intent": "tentang_bot",
+      "karier": [],
+      "situasi": "Kamu belum tahu bot ini bisa apa saja. Tanyakan kemampuannya."
+    },
+    {
+      "kode": "A3",
+      "set": "A",
+      "intent": "mulai_konsultasi",
+      "karier": [],
+      "situasi": "Kamu minta bot membantu memilihkan karier IT yang cocok untukmu."
+    },
+    {
+      "kode": "A4",
+      "set": "A",
+      "intent": "gambaran_karier",
+      "karier": [
+        "data_analyst"
+      ],
+      "situasi": "Kamu ingin tahu pekerjaan sehari-hari seorang Data Analyst itu seperti apa."
+    },
+    {
+      "kode": "A5",
+      "set": "A",
+      "intent": "bandingkan_karier",
+      "karier": [
+        "frontend",
+        "backend"
+      ],
+      "situasi": "Kamu bingung beda antara Frontend dan Backend. Tanyakan perbedaannya."
+    },
+    {
+      "kode": "A6",
+      "set": "A",
+      "intent": "belum_tahu_minat",
+      "karier": [],
+      "situasi": "Kamu bilang ke bot bahwa kamu belum tahu sama sekali minatmu di IT."
+    },
+    {
+      "kode": "A7",
+      "set": "A",
+      "intent": "prospek_kerja",
+      "karier": [
+        "network_cloud_devops"
+      ],
+      "situasi": "Kamu ingin tahu apakah karier DevOps masih punya peluang kerja bagus."
+    },
+    {
+      "kode": "A8",
+      "set": "A",
+      "intent": "skill_dibutuhkan",
+      "karier": [
+        "frontend"
+      ],
+      "situasi": "Kamu ingin tahu skill apa saja yang harus dikuasai untuk jadi Frontend Developer."
+    },
+    {
+      "kode": "A9",
+      "set": "A",
+      "intent": "roadmap_belajar",
+      "karier": [
+        "backend"
+      ],
+      "situasi": "Kamu mau mulai belajar jadi Backend Developer dari nol. Tanyakan urutan belajarnya."
+    },
+    {
+      "kode": "A10",
+      "set": "A",
+      "intent": "bahasa_tools",
+      "karier": [
+        "mobile"
+      ],
+      "situasi": "Kamu ingin tahu bahasa pemrograman atau tools yang dipakai Mobile Developer."
+    },
+    {
+      "kode": "A11",
+      "set": "A",
+      "intent": "portofolio_magang",
+      "karier": [
+        "frontend"
+      ],
+      "situasi": "Kamu ingin tahu proyek apa yang cocok untuk portofolio Frontend Developer."
+    },
+    {
+      "kode": "A12",
+      "set": "A",
+      "intent": "sertifikasi",
+      "karier": [
+        "network_cloud_devops"
+      ],
+      "situasi": "Kamu ingin tahu sertifikasi apa yang cocok untuk DevOps."
+    },
+    {
+      "kode": "A13",
+      "set": "A",
+      "intent": "reset_ulang",
+      "karier": [],
+      "situasi": "Di tengah konsultasi kamu salah menjawab dan ingin mengulang semua pertanyaan dari yang pertama."
+    },
+    {
+      "kode": "A14",
+      "set": "A",
+      "intent": "terima_kasih_penutup",
+      "karier": [],
+      "situasi": "Kamu sudah puas dengan jawaban bot dan ingin berterima kasih."
+    },
+    {
+      "kode": "A15",
+      "set": "A",
+      "intent": "fallback",
+      "karier": [],
+      "situasi": "Tanyakan sesuatu tentang makanan atau memasak ke bot ini (bukan soal karier IT)."
+    },
+    {
+      "kode": "B1",
+      "set": "B",
+      "intent": "sapaan",
+      "karier": [],
+      "situasi": "Kamu menyapa bot ini di pagi hari, sambil santai."
+    },
+    {
+      "kode": "B2",
+      "set": "B",
+      "intent": "tentang_bot",
+      "karier": [],
+      "situasi": "Kamu penasaran siapa atau apa sebenarnya bot ini."
+    },
+    {
+      "kode": "B3",
+      "set": "B",
+      "intent": "mulai_konsultasi",
+      "karier": [],
+      "situasi": "Kamu ingin ikut tes untuk mencari tahu cocoknya kerja di bidang IT apa."
+    },
+    {
+      "kode": "B4",
+      "set": "B",
+      "intent": "gambaran_karier",
+      "karier": [
+        "uiux"
+      ],
+      "situasi": "Kamu ingin tahu apa itu UI/UX Designer dan apa kerjanya."
+    },
+    {
+      "kode": "B5",
+      "set": "B",
+      "intent": "bandingkan_karier",
+      "karier": [
+        "data_analyst",
+        "data_scientist"
+      ],
+      "situasi": "Kamu ingin membandingkan Data Analyst dengan Data Scientist."
+    },
+    {
+      "kode": "B6",
+      "set": "B",
+      "intent": "belum_tahu_minat",
+      "karier": [],
+      "situasi": "Kamu curhat ke bot kalau kamu bingung mau memilih bidang apa."
+    },
+    {
+      "kode": "B7",
+      "set": "B",
+      "intent": "prospek_kerja",
+      "karier": [
+        "backend"
+      ],
+      "situasi": "Kamu ingin tahu prospek kerja Backend Developer ke depannya."
+    },
+    {
+      "kode": "B8",
+      "set": "B",
+      "intent": "skill_dibutuhkan",
+      "karier": [
+        "data_scientist"
+      ],
+      "situasi": "Kamu ingin tahu kemampuan yang dibutuhkan untuk jadi Data Scientist."
+    },
+    {
+      "kode": "B9",
+      "set": "B",
+      "intent": "roadmap_belajar",
+      "karier": [
+        "cybersecurity"
+      ],
+      "situasi": "Kamu ingin tahu langkah belajar Cybersecurity dari awal."
+    },
+    {
+      "kode": "B10",
+      "set": "B",
+      "intent": "bahasa_tools",
+      "karier": [
+        "uiux"
+      ],
+      "situasi": "Kamu ingin tahu software yang dipakai UI/UX Designer."
+    },
+    {
+      "kode": "B11",
+      "set": "B",
+      "intent": "portofolio_magang",
+      "karier": [
+        "data_analyst"
+      ],
+      "situasi": "Kamu ingin tahu cara mencari magang di bidang Data Analyst."
+    },
+    {
+      "kode": "B12",
+      "set": "B",
+      "intent": "sertifikasi",
+      "karier": [
+        "it_support_sysadmin"
+      ],
+      "situasi": "Kamu ingin tahu apakah perlu sertifikat untuk jadi IT Support."
+    },
+    {
+      "kode": "B13",
+      "set": "B",
+      "intent": "reset_ulang",
+      "karier": [],
+      "situasi": "Kamu mau menghapus semua jawaban tes dan mulai lagi."
+    },
+    {
+      "kode": "B14",
+      "set": "B",
+      "intent": "terima_kasih_penutup",
+      "karier": [],
+      "situasi": "Kamu mau menutup obrolan sambil mengucapkan terima kasih."
+    },
+    {
+      "kode": "B15",
+      "set": "B",
+      "intent": "fallback",
+      "karier": [],
+      "situasi": "Tanyakan sesuatu soal cuaca, hiburan, atau olahraga ke bot ini."
+    },
+    {
+      "kode": "C1",
+      "set": "C",
+      "intent": "sapaan",
+      "karier": [],
+      "situasi": "Kamu membuka obrolan dengan bot, mau menyapa seperti ke teman."
+    },
+    {
+      "kode": "C2",
+      "set": "C",
+      "intent": "tentang_bot",
+      "karier": [],
+      "situasi": "Kamu ingin tahu bot ini dibuat untuk apa."
+    },
+    {
+      "kode": "C3",
+      "set": "C",
+      "intent": "mulai_konsultasi",
+      "karier": [],
+      "situasi": "Kamu minta dikonsultasikan soal arah karier IT-mu."
+    },
+    {
+      "kode": "C4",
+      "set": "C",
+      "intent": "gambaran_karier",
+      "karier": [
+        "cybersecurity"
+      ],
+      "situasi": "Kamu penasaran Cybersecurity itu kerjaannya apa."
+    },
+    {
+      "kode": "C5",
+      "set": "C",
+      "intent": "bandingkan_karier",
+      "karier": [
+        "qa_tester",
+        "mobile"
+      ],
+      "situasi": "Kamu bimbang antara QA Tester dan Mobile Developer. Tanyakan bedanya."
+    },
+    {
+      "kode": "C6",
+      "set": "C",
+      "intent": "belum_tahu_minat",
+      "karier": [],
+      "situasi": "Kamu merasa semua bidang IT kelihatan menarik sampai sulit memilih. Ceritakan itu ke bot."
+    },
+    {
+      "kode": "C7",
+      "set": "C",
+      "intent": "prospek_kerja",
+      "karier": [
+        "uiux"
+      ],
+      "situasi": "Kamu ingin tahu masa depan karier UI/UX Designer."
+    },
+    {
+      "kode": "C8",
+      "set": "C",
+      "intent": "skill_dibutuhkan",
+      "karier": [
+        "it_support_sysadmin"
+      ],
+      "situasi": "Kamu ingin tahu syarat keahlian untuk jadi IT Support."
+    },
+    {
+      "kode": "C9",
+      "set": "C",
+      "intent": "roadmap_belajar",
+      "karier": [
+        "data_analyst"
+      ],
+      "situasi": "Kamu ingin tahu mulai belajar Data Analyst dari mana."
+    },
+    {
+      "kode": "C10",
+      "set": "C",
+      "intent": "bahasa_tools",
+      "karier": [
+        "qa_tester"
+      ],
+      "situasi": "Kamu ingin tahu tools yang biasa dipakai QA Tester."
+    },
+    {
+      "kode": "C11",
+      "set": "C",
+      "intent": "portofolio_magang",
+      "karier": [
+        "uiux"
+      ],
+      "situasi": "Kamu ingin tahu portofolio seperti apa yang bagus untuk UI/UX Designer."
+    },
+    {
+      "kode": "C12",
+      "set": "C",
+      "intent": "sertifikasi",
+      "karier": [
+        "cybersecurity"
+      ],
+      "situasi": "Kamu ingin tahu sertifikasi untuk Cybersecurity."
+    },
+    {
+      "kode": "C13",
+      "set": "C",
+      "intent": "reset_ulang",
+      "karier": [],
+      "situasi": "Kamu ingin membatalkan konsultasi yang sedang berjalan."
+    },
+    {
+      "kode": "C14",
+      "set": "C",
+      "intent": "terima_kasih_penutup",
+      "karier": [],
+      "situasi": "Kamu pamit dari obrolan setelah mendapat info yang kamu cari."
+    },
+    {
+      "kode": "C15",
+      "set": "C",
+      "intent": "fallback",
+      "karier": [],
+      "situasi": "Minta tolong bot mengerjakan sesuatu yang sama sekali bukan soal karier IT, misalnya tugas kuliah umum."
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "_meta": {
+    "versi": "0.1",
+    "catatan": "Uji tambahan khusus kesalahan ketik, singkatan, dan kata yang mirip ejaan (24 kalimat). Ditulis SEBELUM perbaikan fuzzy dan tidak dipakai untuk menyetel apa pun. Karena ditulis oleh pembuat sistem dan jumlahnya kecil, hasilnya tetap optimistis. 'karier' = daftar id karier yang diharapkan terdeteksi (berurutan). Jenis: typo_karier, typo_intent, typo_alias_dua_kata (diperkirakan sulit), singkatan, kontrol (tanpa typo; tidak boleh memburuk), ood_mirip (harus fallback)."
+  },
+  "sampel": [
+    {
+      "teks": "prospek frontnd developer gimana",
+      "diharapkan": "prospek_kerja",
+      "karier": [
+        "frontend"
+      ],
+      "jenis": "typo_karier"
+    },
+    {
+      "teks": "skill buat backnd apa",
+      "diharapkan": "skill_dibutuhkan",
+      "karier": [
+        "backend"
+      ],
+      "jenis": "typo_karier"
+    },
+    {
+      "teks": "roadmap belajar cybersecuriti",
+      "diharapkan": "roadmap_belajar",
+      "karier": [
+        "cybersecurity"
+      ],
+      "jenis": "typo_karier"
+    },
+    {
+      "teks": "portofolio untuk frontnd",
+      "diharapkan": "portofolio_magang",
+      "karier": [
+        "frontend"
+      ],
+      "jenis": "typo_karier"
+    },
+    {
+      "teks": "bedanya backend sama frontnd",
+      "diharapkan": "bandingkan_karier",
+      "karier": [
+        "backend",
+        "frontend"
+      ],
+      "jenis": "typo_karier"
+    },
+    {
+      "teks": "tools buat devop apa",
+      "diharapkan": "bahasa_tools",
+      "karier": [
+        "network_cloud_devops"
+      ],
+      "jenis": "typo_karier"
+    },
+    {
+      "teks": "gmn caranya blajar backend dr nol",
+      "diharapkan": "roadmap_belajar",
+      "karier": [
+        "backend"
+      ],
+      "jenis": "typo_intent"
+    },
+    {
+      "teks": "skil apa yg dibutuhkan frontend",
+      "diharapkan": "skill_dibutuhkan",
+      "karier": [
+        "frontend"
+      ],
+      "jenis": "typo_intent"
+    },
+    {
+      "teks": "prospk kerja data analyst",
+      "diharapkan": "prospek_kerja",
+      "karier": [
+        "data_analyst"
+      ],
+      "jenis": "typo_intent"
+    },
+    {
+      "teks": "sertifkasi untuk it support",
+      "diharapkan": "sertifikasi",
+      "karier": [
+        "it_support_sysadmin"
+      ],
+      "jenis": "typo_intent"
+    },
+    {
+      "teks": "porotofolio ui ux gimana",
+      "diharapkan": "portofolio_magang",
+      "karier": [
+        "uiux"
+      ],
+      "jenis": "typo_intent"
+    },
+    {
+      "teks": "rodmap devops dong",
+      "diharapkan": "roadmap_belajar",
+      "karier": [
+        "network_cloud_devops"
+      ],
+      "jenis": "typo_intent"
+    },
+    {
+      "teks": "mulai konsultsi",
+      "diharapkan": "mulai_konsultasi",
+      "karier": [],
+      "jenis": "typo_intent"
+    },
+    {
+      "teks": "prospek data scienctist",
+      "diharapkan": "prospek_kerja",
+      "karier": [
+        "data_scientist"
+      ],
+      "jenis": "typo_alias_dua_kata"
+    },
+    {
+      "teks": "gmn cara belajar ui ux",
+      "diharapkan": "roadmap_belajar",
+      "karier": [
+        "uiux"
+      ],
+      "jenis": "singkatan"
+    },
+    {
+      "teks": "skill utk jadi qa tester apa",
+      "diharapkan": "skill_dibutuhkan",
+      "karier": [
+        "qa_tester"
+      ],
+      "jenis": "singkatan"
+    },
+    {
+      "teks": "prospek frontend developer gimana",
+      "diharapkan": "prospek_kerja",
+      "karier": [
+        "frontend"
+      ],
+      "jenis": "kontrol"
+    },
+    {
+      "teks": "skill buat backend apa",
+      "diharapkan": "skill_dibutuhkan",
+      "karier": [
+        "backend"
+      ],
+      "jenis": "kontrol"
+    },
+    {
+      "teks": "bedanya data analyst sama data scientist",
+      "diharapkan": "bandingkan_karier",
+      "karier": [
+        "data_analyst",
+        "data_scientist"
+      ],
+      "jenis": "kontrol"
+    },
+    {
+      "teks": "roadmap belajar cybersecurity",
+      "diharapkan": "roadmap_belajar",
+      "karier": [
+        "cybersecurity"
+      ],
+      "jenis": "kontrol"
+    },
+    {
+      "teks": "berapa jarak jakarta ke bandung",
+      "diharapkan": "fallback",
+      "karier": [],
+      "jenis": "ood_mirip"
+    },
+    {
+      "teks": "harga mobil bekas berapa",
+      "diharapkan": "fallback",
+      "karier": [],
+      "jenis": "ood_mirip"
+    },
+    {
+      "teks": "resep nasi goreng enak",
+      "diharapkan": "fallback",
+      "karier": [],
+      "jenis": "ood_mirip"
+    },
+    {
+      "teks": "kapan konser berikutnya",
+      "diharapkan": "fallback",
+      "karier": [],
+      "jenis": "ood_mirip"
+    }
+  ]
+}

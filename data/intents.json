@@ -1,0 +1,481 @@
+{
+  "_meta": {
+    "versi": "0.1",
+    "catatan": "Contoh kalimat adalah DATA LATIH. Jangan campur dengan data uji (data/test_set.json). Target akhir: 8-15 contoh per intent; tambahkan variasi gaya bahasa, singkatan, dan typo. Versi 0.2: contoh latih ditambah setelah analisis kesalahan validasi leave-one-out (bukan dari data uji). Versi 0.3: contoh bentuk pendek ('skill backend') ditambah setelah demo dialog menunjukkan kueri pendek ditolak atau salah intent. Versi 0.4: keyword generik dihapus berdasarkan analisis kekhususan (jumlah kecocokan dalam intent, di intent lain, dan di kalimat di luar topik pada validation_set.json): siapa, bot, rekomendasi, cocok, kerjanya, jelaskan, dibutuhkan, laku, dipelajari, mulai dari, aplikasi, ujian. Catatan transparansi: kata 'tugasnya' juga dihapus karena bermakna ganda (tugas pekerjaan vs tugas kuliah); masalah ini pertama kali terlihat pada evaluasi data uji pertama.",
+    "placeholder_jawaban": [
+      "{nama}",
+      "{deskripsi}",
+      "{skill}",
+      "{tools}",
+      "{roadmap}",
+      "{portofolio}",
+      "{sertifikasi}",
+      "{prospek}",
+      "{daftar_karier}"
+    ]
+  },
+  "intents": [
+    {
+      "tag": "sapaan",
+      "deskripsi": "Pengguna menyapa bot.",
+      "perlu_entitas_karier": false,
+      "contoh_kalimat": [
+        "halo",
+        "hai",
+        "hi bot",
+        "selamat pagi",
+        "selamat siang kak",
+        "selamat sore",
+        "assalamualaikum",
+        "hallo min",
+        "hey",
+        "halo kak, mau tanya dong",
+        "halo selamat malam",
+        "pagi bot"
+      ],
+      "jawaban": [
+        "Halo! Aku asisten konsultasi karier IT. Kamu bisa bertanya soal karier IT atau mulai konsultasi untuk mendapat rekomendasi karier yang cocok."
+      ],
+      "keyword": [
+        "halo",
+        "hai",
+        "pagi",
+        "siang",
+        "sore",
+        "assalamualaikum"
+      ]
+    },
+    {
+      "tag": "tentang_bot",
+      "deskripsi": "Pengguna bertanya identitas atau kemampuan bot.",
+      "perlu_entitas_karier": false,
+      "contoh_kalimat": [
+        "kamu itu siapa",
+        "kamu bisa bantu apa aja",
+        "fungsi kamu apa",
+        "ini bot apa",
+        "kamu bisa ngapain",
+        "apa yang bisa kamu lakukan",
+        "jelasin dong kamu itu apa",
+        "fitur kamu apa saja",
+        "bot ini buat apa",
+        "kamu bisa kasih saran apa",
+        "kamu ini apa sebenarnya",
+        "kamu dibuat buat apa",
+        "bisa bantu apa aja kamu",
+        "kenalan dulu dong kamu siapa",
+        "apa manfaat bot ini"
+      ],
+      "jawaban": [
+        "Aku chatbot prototipe akademik untuk konsultasi karier IT. Aku bisa menjelaskan karier, skill, roadmap belajar, dan memberi rekomendasi karier berdasarkan minatmu. Aku bukan pengganti konselor karier."
+      ],
+      "keyword": [
+        "fungsi",
+        "fitur"
+      ]
+    },
+    {
+      "tag": "mulai_konsultasi",
+      "deskripsi": "Pengguna ingin memulai sesi konsultasi atau tes minat.",
+      "perlu_entitas_karier": false,
+      "contoh_kalimat": [
+        "aku bingung mau ambil karier IT apa",
+        "mulai konsultasi dong",
+        "tolong bantu pilihin karier IT",
+        "mau tes minat karier",
+        "saya ingin konsultasi karier",
+        "rekomendasiin karier IT yang cocok buat aku",
+        "aku cocoknya jadi apa ya di IT",
+        "mulai tes",
+        "bantu aku nentuin jalur karir",
+        "gue cocok jadi apa",
+        "pengen konsul karir it",
+        "aku mau tes karier it",
+        "bantu aku cari karier it yang cocok",
+        "kasih aku rekomendasi karier dong",
+        "boleh mulai sesi konsultasi",
+        "aku ingin tahu cocoknya di bidang it apa"
+      ],
+      "jawaban": [
+        "Oke, kita mulai konsultasi. Aku akan mengajukan beberapa pertanyaan singkat tentang minat dan kebiasaan kerjamu. Jawab dengan skala 1 sampai 5."
+      ],
+      "keyword": [
+        "konsultasi",
+        "konsul",
+        "tes minat",
+        "pilihin"
+      ],
+      "aksi": "mulai_dialog"
+    },
+    {
+      "tag": "gambaran_karier",
+      "deskripsi": "Pengguna bertanya apa itu suatu karier dan pekerjaannya.",
+      "perlu_entitas_karier": true,
+      "contoh_kalimat": [
+        "data analyst itu kerjanya ngapain",
+        "jelaskan apa itu backend developer",
+        "ui ux designer itu apa sih",
+        "kerjaan seorang qa tester gimana",
+        "apa itu cybersecurity",
+        "ceritain soal devops dong",
+        "mobile developer tugasnya apa",
+        "gambaran pekerjaan frontend",
+        "sehari-hari data scientist ngapain",
+        "apa itu it support",
+        "jelasin profesi data scientist",
+        "sebenarnya backend developer itu ngapain aja",
+        "gimana sih kerjaan sehari-hari ui ux",
+        "kerja jadi qa tester itu seperti apa",
+        "tugas utama seorang cybersecurity apa",
+        "devops itu pekerjaan yang gimana",
+        "backend itu apa",
+        "qa tester itu apa",
+        "gambaran frontend",
+        "devops itu pekerjaan apa"
+      ],
+      "jawaban_template": "{nama}: {deskripsi}",
+      "jawaban_tanpa_entitas": "Karier mana yang ingin kamu ketahui? Pilihannya: {daftar_karier}.",
+      "keyword": [
+        "apa itu",
+        "gambaran",
+        "sehari-hari"
+      ]
+    },
+    {
+      "tag": "bandingkan_karier",
+      "deskripsi": "Pengguna membandingkan dua karier.",
+      "perlu_entitas_karier": true,
+      "jumlah_entitas": 2,
+      "contoh_kalimat": [
+        "bedanya frontend sama backend apa",
+        "data analyst vs data scientist",
+        "mending ui/ux atau frontend",
+        "bedain network engineer dengan sysadmin",
+        "perbandingan mobile developer dan frontend developer",
+        "qa tester sama developer bedanya apa",
+        "cybersecurity atau devops enak mana",
+        "apa perbedaan data scientist dan data analyst",
+        "frontend atau mobile developer bedanya apa",
+        "mana lebih bagus data scientist atau backend",
+        "bedanya mobile developer dengan backend developer",
+        "enakan jadi qa tester atau devops",
+        "bedain ui ux sama frontend dong",
+        "frontend vs backend",
+        "mobile vs frontend"
+      ],
+      "jawaban_template": "Perbandingan {nama_1} dan {nama_2}: lihat tabel atribut di panel penjelasan.",
+      "jawaban_tanpa_entitas": "Sebutkan dua karier yang ingin dibandingkan. Pilihannya: {daftar_karier}.",
+      "keyword": [
+        "beda",
+        "bedanya",
+        "vs",
+        "versus",
+        "mending",
+        "perbandingan",
+        "atau"
+      ]
+    },
+    {
+      "tag": "belum_tahu_minat",
+      "deskripsi": "Pengguna belum tahu minatnya.",
+      "perlu_entitas_karier": false,
+      "contoh_kalimat": [
+        "aku nggak tau suka apa",
+        "bingung banget sama minat sendiri",
+        "belum tahu aku tertarik ke bidang apa",
+        "gimana cara tau minatku",
+        "saya masih ragu dengan pilihan",
+        "ga ada bayangan mau jadi apa",
+        "semua kelihatan menarik jadi bingung",
+        "aku gak punya passion",
+        "belum ada gambaran sama sekali",
+        "gimana caranya tahu bidang yang cocok buat aku",
+        "aku masih bingung minatku di it",
+        "nggak ada bayangan karier sama sekali",
+        "bingung mau fokus ke mana",
+        "aku belum tahu bakatku apa"
+      ],
+      "jawaban": [
+        "Tidak apa-apa, itu wajar. Coba mulai konsultasi: aku akan mengajukan pertanyaan ringan untuk membantu menggali kecenderunganmu."
+      ],
+      "keyword": [
+        "bingung",
+        "nggak tau",
+        "ga tau",
+        "belum tahu",
+        "ragu",
+        "passion",
+        "minat"
+      ],
+      "aksi": "tawarkan_dialog"
+    },
+    {
+      "tag": "prospek_kerja",
+      "deskripsi": "Pengguna bertanya prospek kerja suatu karier.",
+      "perlu_entitas_karier": true,
+      "contoh_kalimat": [
+        "prospek kerja data analyst gimana",
+        "masa depan cybersecurity cerah ga",
+        "apakah banyak lowongan frontend developer",
+        "peluang kerja backend developer",
+        "karier ui ux masih dibutuhkan ga",
+        "devops prospeknya bagus ga",
+        "masih laku ga jadi qa tester",
+        "peluang karier mobile developer",
+        "prospek jadi data scientist",
+        "karier cybersecurity masih menjanjikan nggak",
+        "lowongan data scientist banyak ga",
+        "peluang jadi ui ux designer gimana",
+        "apakah devops masih dicari perusahaan",
+        "masa depan backend developer gimana",
+        "prospek backend",
+        "prospek ui ux",
+        "prospek frontend",
+        "peluang devops"
+      ],
+      "jawaban_template": "Prospek {nama}: {prospek}",
+      "jawaban_tanpa_entitas": "Prospek karier yang mana? Pilihannya: {daftar_karier}.",
+      "keyword": [
+        "prospek",
+        "peluang",
+        "lowongan",
+        "masa depan"
+      ]
+    },
+    {
+      "tag": "skill_dibutuhkan",
+      "deskripsi": "Pengguna bertanya skill yang dibutuhkan suatu karier.",
+      "perlu_entitas_karier": true,
+      "contoh_kalimat": [
+        "skill apa yang dibutuhkan buat jadi backend",
+        "apa aja kemampuan yang harus dikuasai ui ux",
+        "syarat jadi data analyst apa",
+        "butuh skill apa untuk cybersecurity",
+        "kemampuan dasar frontend",
+        "keahlian apa buat jadi qa",
+        "yang harus dipelajari buat devops apa",
+        "skill wajib data scientist",
+        "perlu bisa apa buat jadi it support",
+        "kemampuan apa yang harus dimiliki data analyst",
+        "apa saja yang perlu dikuasai backend developer",
+        "syarat keahlian jadi frontend",
+        "skill dasar buat masuk cybersecurity apa",
+        "keahlian wajib seorang qa",
+        "skill backend",
+        "skill ui ux designer",
+        "skill data scientist",
+        "kemampuan cybersecurity",
+        "syarat frontend"
+      ],
+      "jawaban_template": "Skill utama {nama}: {skill}",
+      "jawaban_tanpa_entitas": "Skill untuk karier yang mana? Pilihannya: {daftar_karier}.",
+      "keyword": [
+        "skill",
+        "kemampuan",
+        "keahlian",
+        "syarat",
+        "dikuasai"
+      ]
+    },
+    {
+      "tag": "roadmap_belajar",
+      "deskripsi": "Pengguna bertanya urutan atau jalur belajar suatu karier.",
+      "perlu_entitas_karier": true,
+      "contoh_kalimat": [
+        "mulai belajar data science dari mana",
+        "roadmap jadi frontend developer",
+        "langkah belajar cybersecurity dari nol",
+        "gimana cara belajar backend dari awal",
+        "urutan belajar mobile dev",
+        "tahapan belajar jadi ui ux designer",
+        "belajar devops mulai dari apa",
+        "jalur belajar qa tester",
+        "roadmap data analyst",
+        "langkah belajar ui ux dari awal",
+        "mau jadi backend developer harus belajar apa dulu",
+        "kasih urutan belajar data analyst",
+        "jalur belajar jadi devops dari nol",
+        "cara mulai belajar mobile development",
+        "roadmap backend",
+        "roadmap ui ux",
+        "roadmap devops",
+        "belajar frontend dari mana"
+      ],
+      "jawaban_template": "Roadmap belajar {nama}: {roadmap}",
+      "jawaban_tanpa_entitas": "Roadmap untuk karier yang mana? Pilihannya: {daftar_karier}.",
+      "keyword": [
+        "roadmap",
+        "belajar",
+        "langkah",
+        "urutan",
+        "tahapan",
+        "jalur"
+      ]
+    },
+    {
+      "tag": "bahasa_tools",
+      "deskripsi": "Pengguna bertanya bahasa pemrograman atau tools untuk suatu karier.",
+      "perlu_entitas_karier": true,
+      "contoh_kalimat": [
+        "bahasa pemrograman buat backend apa",
+        "tools yang dipakai ui ux apa",
+        "software apa buat data analyst",
+        "pake bahasa apa buat mobile dev",
+        "framework apa buat frontend",
+        "tools cybersecurity apa aja",
+        "python atau java buat data science",
+        "alat yang dipakai devops",
+        "tools buat qa tester",
+        "bahasa apa yang dipakai backend developer",
+        "software desain buat ui ux apa",
+        "framework populer buat frontend apa",
+        "tools yang wajib dikuasai data analyst",
+        "library python buat data scientist apa",
+        "tools backend",
+        "tools ui ux",
+        "bahasa pemrograman data science"
+      ],
+      "jawaban_template": "Tools yang umum untuk {nama}: {tools}",
+      "jawaban_tanpa_entitas": "Tools untuk karier yang mana? Pilihannya: {daftar_karier}.",
+      "keyword": [
+        "tools",
+        "software",
+        "bahasa pemrograman",
+        "framework",
+        "alat"
+      ]
+    },
+    {
+      "tag": "portofolio_magang",
+      "deskripsi": "Pengguna bertanya portofolio, proyek latihan, atau magang.",
+      "perlu_entitas_karier": true,
+      "contoh_kalimat": [
+        "gimana cara cari magang di bidang IT",
+        "portofolio apa yang bagus buat frontend",
+        "proyek apa yang cocok buat portofolio data analyst",
+        "tips bikin portofolio ui ux",
+        "cara dapet magang backend",
+        "perlu portofolio ga buat jadi qa",
+        "proyek buat latihan cybersecurity apa",
+        "gimana cara nyari internship",
+        "contoh proyek portofolio mobile dev",
+        "proyek apa yang bisa dimasukin ke portofolio frontend",
+        "cara cari internship di perusahaan it",
+        "perlu bikin portofolio apa buat jadi data analyst",
+        "gimana dapat magang sebagai qa tester",
+        "contoh portofolio ui ux yang bagus",
+        "portofolio backend",
+        "portofolio data scientist",
+        "magang frontend"
+      ],
+      "jawaban_template": "Ide portofolio untuk {nama}: {portofolio}",
+      "jawaban_tanpa_entitas": "Portofolio untuk karier yang mana? Pilihannya: {daftar_karier}.",
+      "keyword": [
+        "portofolio",
+        "magang",
+        "internship",
+        "proyek",
+        "latihan"
+      ]
+    },
+    {
+      "tag": "sertifikasi",
+      "deskripsi": "Pengguna bertanya sertifikasi untuk suatu karier.",
+      "perlu_entitas_karier": true,
+      "contoh_kalimat": [
+        "sertifikasi apa buat network engineer",
+        "perlu sertifikat ga buat jadi data analyst",
+        "sertifikasi cybersecurity yang bagus apa",
+        "sertifikat buat it support",
+        "ada sertifikasi untuk qa tester",
+        "apakah sertifikasi penting buat devops",
+        "sertifikasi cloud apa yang cocok pemula",
+        "sertifikasi buat jadi tester",
+        "sertifikat apa yang bagus buat cybersecurity",
+        "perlu sertifikasi nggak buat jadi backend",
+        "sertifikasi yang dicari perusahaan buat data analyst",
+        "kursus bersertifikat buat it support apa",
+        "sertifikasi backend",
+        "sertifikasi qa",
+        "sertifikat devops"
+      ],
+      "jawaban_template": "Sertifikasi yang sering disebut untuk {nama}: {sertifikasi}",
+      "jawaban_tanpa_entitas": "Sertifikasi untuk karier yang mana? Pilihannya: {daftar_karier}.",
+      "keyword": [
+        "sertifikasi",
+        "sertifikat",
+        "certification"
+      ]
+    },
+    {
+      "tag": "reset_ulang",
+      "deskripsi": "Pengguna ingin mengulang sesi atau mengganti jawaban.",
+      "perlu_entitas_karier": false,
+      "contoh_kalimat": [
+        "ulang dari awal",
+        "reset",
+        "mulai lagi dari awal",
+        "ganti jawaban",
+        "aku mau ulangi tesnya",
+        "hapus semua jawabanku",
+        "coba lagi dari awal ya",
+        "restart dong",
+        "salah jawab, ulang",
+        "mulai ulang sesi",
+        "hapus jawaban dan ulang",
+        "aku mau tes lagi dari nol"
+      ],
+      "jawaban": [
+        "Oke, sesi direset. Kamu bisa mulai konsultasi lagi atau bertanya tentang karier IT."
+      ],
+      "keyword": [
+        "ulang",
+        "reset",
+        "restart",
+        "mulai lagi",
+        "ganti jawaban",
+        "hapus"
+      ],
+      "aksi": "reset_sesi"
+    },
+    {
+      "tag": "terima_kasih_penutup",
+      "deskripsi": "Pengguna berterima kasih atau menutup percakapan.",
+      "perlu_entitas_karier": false,
+      "contoh_kalimat": [
+        "makasih",
+        "terima kasih ya",
+        "thanks banget",
+        "oke udah cukup",
+        "sip makasih infonya",
+        "makasih kak sangat membantu",
+        "udah jelas, terima kasih",
+        "mantap thanks",
+        "sampai jumpa",
+        "terima kasih banyak ya",
+        "oke sudah jelas makasih",
+        "cukup sekian, terima kasih"
+      ],
+      "jawaban": [
+        "Sama-sama! Semoga membantu. Hasil dari aku adalah panduan awal, jadi tetap cek sumber lain dan coba langsung bidang yang menarik buatmu."
+      ],
+      "keyword": [
+        "makasih",
+        "terima kasih",
+        "thanks",
+        "cukup",
+        "sampai jumpa"
+      ]
+    }
+  ],
+  "fallback": {
+    "deskripsi": "Dipakai ketika skor kemiripan tertinggi di bawah ambang (lihat chatbot/config.py).",
+    "jawaban": [
+      "Maaf, aku belum mengerti maksudmu. Aku fokus pada konsultasi karier IT. Kamu bisa bertanya tentang skill, roadmap, tools, portofolio, atau ketik 'mulai konsultasi'."
+    ]
+  },
+  "klarifikasi": {
+    "deskripsi": "Dipakai ketika dua intent teratas hampir sama skornya (selisih di bawah AMBIGUITY_MARGIN_INTENT).",
+    "jawaban": "Maksudmu {intent_1} atau {intent_2}? Tolong perjelas pertanyaanmu."
+  }
+}

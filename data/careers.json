@@ -1,0 +1,950 @@
+{
+  "_meta": {
+    "versi": "0.2",
+    "skala_atribut": "0-5 (0 tidak relevan, 5 inti pekerjaan)",
+    "urutan_atribut": [
+      "logika",
+      "mat_stat",
+      "visual",
+      "ketelitian",
+      "komunikasi",
+      "keamanan",
+      "infrastruktur",
+      "data"
+    ],
+    "label_atribut": {
+      "logika": "Logika pemrograman",
+      "mat_stat": "Matematika-statistik",
+      "visual": "Visual-desain",
+      "ketelitian": "Ketelitian (detail/debugging)",
+      "komunikasi": "Komunikasi-kolaborasi",
+      "keamanan": "Keamanan-investigasi",
+      "infrastruktur": "Infrastruktur-sistem",
+      "data": "Data-analisis"
+    },
+    "catatan": "Skor final ditetapkan dari sumber yang dibaca pada 2026-11-01 (O*NET OnLine, My Next Move, BLS OOH). Lihat 'tingkat_bukti_skor' per karier. Sumber sekunder dan sel [PENILAIAN] harus divalidasi. Field skill/tools/roadmap/sertifikasi/prospek belum diverifikasi.",
+    "metode_skor": "Skor 0-5 = seberapa sentral atribut itu dalam pekerjaan sehari-hari. Bila O*NET memberi nilai importance numerik (0-100): >=80 -> 5, 65-79 -> 4, 50-64 -> 3, 30-49 -> 2, 10-29 -> 1, <10 -> 0. Bila hanya urutan/daftar (O*NET ringkas, BLS OOH): 5 = inti pekerjaan, 4 = muncul eksplisit dan menonjol, 3 = muncul eksplisit tetapi tidak menonjol, 2 = pendukung/tidak langsung, 1 = hampir tidak disebut, 0 = tidak ada dan tidak relevan. Sel bertanda [PENILAIAN] adalah penilaian penulis yang tidak punya dukungan langsung dari sumber dan wajib divalidasi.",
+    "catatan_batasan": [
+      "O*NET dan BLS adalah data pasar kerja AS, bukan Indonesia.",
+      "O*NET tidak memisahkan frontend/backend/mobile/DevOps; karier tersebut dipetakan ke okupasi terdekat.",
+      "BLS memproyeksikan okupasi 'network and computer systems administrators' turun 4% pada 2025-2035 (AS); peran cloud/DevOps tidak diukur terpisah."
+    ]
+  },
+  "careers": [
+    {
+      "id": "frontend",
+      "nama": "Frontend Developer",
+      "alias": [
+        "frontend",
+        "front end",
+        "front-end",
+        "fe",
+        "ui developer",
+        "pengembang web antarmuka"
+      ],
+      "deskripsi": "Membangun bagian aplikasi web yang dilihat dan digunakan langsung oleh pengguna: tata letak, interaksi, dan performa di browser.",
+      "atribut": {
+        "logika": 4,
+        "mat_stat": 2,
+        "visual": 3,
+        "ketelitian": 4,
+        "komunikasi": 3,
+        "keamanan": 2,
+        "infrastruktur": 2,
+        "data": 2
+      },
+      "skill": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Responsive design",
+        "Framework UI (React/Vue)",
+        "Git",
+        "Konsumsi REST API",
+        "Dasar aksesibilitas"
+      ],
+      "tools": [
+        "VS Code",
+        "Git/GitHub",
+        "Browser DevTools",
+        "Figma (membaca desain)",
+        "npm"
+      ],
+      "roadmap": [
+        "HTML dan CSS dasar",
+        "JavaScript dasar sampai menengah",
+        "Git dan GitHub",
+        "Satu framework UI (React atau Vue)",
+        "Responsive design, aksesibilitas, dan konsumsi API",
+        "Proyek portofolio (landing page, dashboard)"
+      ],
+      "portofolio": [
+        "Beberapa situs responsif",
+        "Klon antarmuka aplikasi populer",
+        "Dashboard yang mengonsumsi API publik"
+      ],
+      "sertifikasi": [],
+      "prospek": "Dibutuhkan di perusahaan produk, agensi, dan startup yang memiliki produk web. Portofolio biasanya menjadi pembeda utama untuk level pemula.",
+      "sumber": [
+        {
+          "judul": "My Next Move 15-1254.00 Web Developers (profil ringkas O*NET)",
+          "url": "https://www.mynextmove.org/profile/bright/15-1254.00",
+          "jenis": "primer",
+          "tanggal_akses": "2026-11-01"
+        },
+        {
+          "judul": "O*NET OnLine 15-1254.00 Web Developers (ringkasan dan hasil pencarian kata kunci)",
+          "url": "https://www.onetonline.org/link/custom/15-1254.00",
+          "jenis": "primer",
+          "tanggal_akses": "2026-11-01"
+        }
+      ],
+      "status_verifikasi": "skor_final_berbasis_sumber_perlu_review_pengguna",
+      "skor_draf": {
+        "logika": 3,
+        "mat_stat": 1,
+        "visual": 4,
+        "ketelitian": 4,
+        "komunikasi": 3,
+        "keamanan": 1,
+        "infrastruktur": 1,
+        "data": 1
+      },
+      "alasan_skor_final": {
+        "logika": "O*NET 15-1254.00: tugas 'write supporting code for Web applications' dan 'evaluate code'; knowledge teratas Computers and Electronics; ability 'use rules to solve problems'.",
+        "mat_stat": "O*NET 15-1254.00: knowledge Math (aljabar, kalkulus, statistik) tercantum, tetapi di bawah Computers and Electronics dan English.",
+        "visual": "O*NET 15-1254.00: knowledge multimedia dan ability visual understanding tercantum; tugas 'design, build, or maintain Web sites'. Tidak seeksplisit okupasi 15-1255 sehingga 3.",
+        "ketelitian": "O*NET 15-1254.00: Attention to Detail tercantum pada karakteristik; deskripsi menekankan kode terstruktur dan kompatibel dengan browser/perangkat.",
+        "komunikasi": "O*NET 15-1254.00: tugas 'confer with management or development teams' dan 'communicate with network personnel or hosting agencies'.",
+        "keamanan": "O*NET 15-1254.00: DWA 'implement security measures for computer or information systems' tercantum, tetapi tidak ada di knowledge/skill utama.",
+        "infrastruktur": "O*NET 15-1254.00: deskripsi menyebut optimasi performa, skalabilitas, dan proses sisi server; tugas backup file dan koordinasi hosting.",
+        "data": "O*NET 15-1254.00: tugas 'develop databases that support Web applications'."
+      },
+      "tingkat_bukti_skor": "sedang (daftar knowledge/skill O*NET tanpa angka)"
+    },
+    {
+      "id": "backend",
+      "nama": "Backend Developer",
+      "alias": [
+        "backend",
+        "back end",
+        "back-end",
+        "be",
+        "server side",
+        "pengembang backend"
+      ],
+      "deskripsi": "Membangun logika bisnis, API, dan basis data di sisi server yang menjadi tulang punggung aplikasi.",
+      "atribut": {
+        "logika": 5,
+        "mat_stat": 3,
+        "visual": 1,
+        "ketelitian": 4,
+        "komunikasi": 3,
+        "keamanan": 2,
+        "infrastruktur": 3,
+        "data": 3
+      },
+      "skill": [
+        "Satu bahasa server (Python/Java/Node.js/PHP/Go)",
+        "REST API",
+        "SQL dan NoSQL",
+        "Autentikasi dan otorisasi",
+        "Struktur data dan algoritma",
+        "Testing",
+        "Git"
+      ],
+      "tools": [
+        "Postman",
+        "Docker",
+        "Git/GitHub",
+        "PostgreSQL/MySQL",
+        "VS Code/IDE"
+      ],
+      "roadmap": [
+        "Dasar pemrograman dan struktur data",
+        "Satu bahasa backend beserta framework-nya",
+        "SQL dan perancangan basis data",
+        "Membangun dan mendokumentasikan REST API",
+        "Autentikasi, keamanan dasar, dan testing",
+        "Docker dan deployment dasar"
+      ],
+      "portofolio": [
+        "REST API lengkap dengan autentikasi",
+        "Aplikasi CRUD dengan basis data relasional",
+        "Layanan yang sudah ter-deploy"
+      ],
+      "sertifikasi": [],
+      "prospek": "Dibutuhkan di hampir semua organisasi yang mengembangkan sistem atau layanan digital, dengan bidang yang luas mulai dari fintech sampai e-commerce.",
+      "sumber": [
+        {
+          "judul": "O*NET OnLine 15-1252.00 Software Developers (Summary)",
+          "url": "https://www.onetonline.org/link/summary/15-1252.00",
+          "jenis": "primer",
+          "tanggal_akses": "2026-11-01"
+        },
+        {
+          "judul": "BLS Occupational Outlook Handbook: Software Developers, QA Analysts, and Testers",
+          "url": "https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm",
+          "jenis": "primer",
+          "tanggal_akses": "2026-11-01"
+        }
+      ],
+      "status_verifikasi": "skor_final_berbasis_sumber_perlu_review_pengguna",
+      "skor_draf": {
+        "logika": 5,
+        "mat_stat": 2,
+        "visual": 1,
+        "ketelitian": 4,
+        "komunikasi": 2,
+        "keamanan": 2,
+        "infrastruktur": 3,
+        "data": 2
+      },
+      "alasan_skor_final": {
+        "logika": "O*NET 15-1252.00: Programming adalah Transferable Skill pertama, Working with Computers aktivitas kerja pertama, Deductive Reasoning ability pertama.",
+        "mat_stat": "O*NET 15-1252.00: Mathematics salah satu dari 4 knowledge; tugas 'use scientific analysis and mathematical models'; DWA 'apply mathematical principles or statistical approaches'.",
+        "visual": "O*NET 15-1252.00: tidak ada knowledge Design dalam 4 knowledge; unsur visual hanya lewat perangkat GUI (Figma) di daftar teknologi.",
+        "ketelitian": "O*NET 15-1252.00: Attention to Detail termasuk work style; 44% responden menilai ketepatan Very important; ability Problem Sensitivity. BLS OOH: detail oriented.",
+        "komunikasi": "O*NET 15-1252.00: Communicating with Supervisors, Peers... aktivitas ke-5; 71% menilai kerja tim Extremely important; knowledge Customer and Personal Service.",
+        "keamanan": "O*NET 15-1252.00: tugas 'security needs to determine hardware configuration'; teknologi SSO, firewall, VPN, enkripsi tercantum, tetapi bukan knowledge utama.",
+        "infrastruktur": "O*NET 15-1252.00: DWA 'monitor computer system performance' dan 'coordinate software or hardware installation'; judul sampel mencakup DevOps Engineer dan Infrastructure Engineer; teknologi Terraform dan Jenkins.",
+        "data": "O*NET 15-1252.00: Processing Information (ke-2) dan Analyzing Data or Information; tugas 'store, retrieve, and manipulate data'; banyak perangkat basis data."
+      },
+      "tingkat_bukti_skor": "sedang (urutan daftar O*NET; okupasi mencakup seluruh Software Developers, bukan khusus backend)"
+    },
+    {
+      "id": "mobile",
+      "nama": "Mobile Developer",
+      "alias": [
+        "mobile",
+        "mobile developer",
+        "android developer",
+        "ios developer",
+        "pengembang aplikasi hp",
+        "app developer",
+        "flutter",
+        "react native"
+      ],
+      "deskripsi": "Membangun aplikasi untuk smartphone, baik native (Android/iOS) maupun lintas platform.",
+      "atribut": {
+        "logika": 4,
+        "mat_stat": 2,
+        "visual": 3,
+        "ketelitian": 4,
+        "komunikasi": 3,
+        "keamanan": 2,
+        "infrastruktur": 1,
+        "data": 2
+      },
+      "skill": [
+        "Kotlin atau Swift atau Dart",
+        "Siklus hidup aplikasi mobile",
+        "UI mobile",
+        "Konsumsi REST API",
+        "Penyimpanan lokal",
+        "Publikasi ke store"
+      ],
+      "tools": [
+        "Android Studio",
+        "Xcode (untuk iOS)",
+        "Flutter",
+        "Firebase",
+        "Git/GitHub"
+      ],
+      "roadmap": [
+        "Dasar pemrograman",
+        "Pilih jalur: Android native, iOS native, atau lintas platform",
+        "Komponen UI dan navigasi",
+        "Konsumsi API dan penyimpanan lokal",
+        "Testing di berbagai perangkat",
+        "Publikasi aplikasi atau build untuk demo"
+      ],
+      "portofolio": [
+        "Aplikasi to-do atau catatan dengan penyimpanan lokal",
+        "Aplikasi yang mengonsumsi API",
+        "Aplikasi yang sudah dirilis atau di-build"
+      ],
+      "sertifikasi": [],
+      "prospek": "Dibutuhkan oleh perusahaan yang memiliki produk berbasis aplikasi, dengan pilihan jalur native atau lintas platform.",
+      "sumber": [
+        {
+          "judul": "O*NET OnLine 15-1252.00 Software Developers (Summary)",
+          "url": "https://www.onetonline.org/link/summary/15-1252.00",
+          "jenis": "primer",
+          "tanggal_akses": "2026-11-01"
+        }
+      ],
+      "status_verifikasi": "skor_final_berbasis_sumber_perlu_review_pengguna",
+      "skor_draf": {
+        "logika": 4,
+        "mat_stat": 1,
+        "visual": 3,
+        "ketelitian": 4,
+        "komunikasi": 2,
+        "keamanan": 1,
+        "infrastruktur": 1,
+        "data": 1
+      },
+      "alasan_skor_final": {
+        "logika": "O*NET 15-1252.00: Programming skill pertama. Apple iOS dan Google Android tercantum sebagai Hot Technology di okupasi ini; turun satu tingkat dari backend [PENILAIAN pada penyesuaian].",
+        "mat_stat": "O*NET 15-1252.00: Mathematics salah satu knowledge; diturunkan satu tingkat dari backend karena pekerjaan mobile lebih berorientasi antarmuka [PENILAIAN].",
+        "visual": "O*NET 15-1252.00: perangkat GUI (Figma) tercantum; dinaikkan karena pekerjaan mobile bergantung pada UI [PENILAIAN].",
+        "ketelitian": "O*NET 15-1252.00: Attention to Detail work style; ability Problem Sensitivity.",
+        "komunikasi": "O*NET 15-1252.00: aktivitas komunikasi dan kerja tim sama dengan Software Developers.",
+        "keamanan": "O*NET 15-1252.00: teknologi enkripsi dan SSO tercantum; bukan knowledge utama.",
+        "infrastruktur": "[PENILAIAN] Berbeda dari backend: konfigurasi server bukan inti pekerjaan mobile.",
+        "data": "[PENILAIAN] Turun satu tingkat dari backend karena tidak mengelola basis data sisi server sebagai inti."
+      },
+      "tingkat_bukti_skor": "rendah (O*NET tidak punya okupasi khusus mobile; diturunkan dari Software Developers)"
+    },
+    {
+      "id": "data_analyst",
+      "nama": "Data Analyst",
+      "alias": [
+        "data analyst",
+        "analis data",
+        "data analis",
+        "da",
+        "bi analyst",
+        "analisis data"
+      ],
+      "deskripsi": "Mengolah dan menganalisis data untuk menjawab pertanyaan bisnis, lalu menyajikannya dalam laporan atau dashboard.",
+      "atribut": {
+        "logika": 3,
+        "mat_stat": 4,
+        "visual": 3,
+        "ketelitian": 4,
+        "komunikasi": 4,
+        "keamanan": 1,
+        "infrastruktur": 1,
+        "data": 5
+      },
+      "skill": [
+        "SQL",
+        "Spreadsheet (Excel)",
+        "Statistik deskriptif",
+        "Visualisasi data",
+        "Python atau R dasar",
+        "Penyampaian temuan (data storytelling)"
+      ],
+      "tools": [
+        "Excel",
+        "SQL",
+        "Power BI / Tableau / Looker Studio",
+        "Python (pandas)",
+        "Jupyter"
+      ],
+      "roadmap": [
+        "Spreadsheet dan statistik dasar",
+        "SQL",
+        "Visualisasi dan dashboard (Power BI/Tableau/Looker Studio)",
+        "Python (pandas) untuk pembersihan dan analisis",
+        "Analisis kasus nyata dan penyampaian hasil",
+        "Proyek portofolio dengan dataset terbuka"
+      ],
+      "portofolio": [
+        "Dashboard dari dataset terbuka",
+        "Studi kasus analisis lengkap dengan rekomendasi",
+        "Notebook pembersihan dan eksplorasi data"
+      ],
+      "sertifikasi": [
+        "Google Data Analytics Certificate",
+        "Microsoft Power BI Data Analyst (PL-300)"
+      ],
+      "prospek": "Dibutuhkan lintas sektor yang memakai data untuk keputusan, seperti retail, perbankan, dan teknologi.",
+      "sumber": [
+        {
+          "judul": "BLS Occupational Outlook Handbook: Data Scientists",
+          "url": "https://www.bls.gov/ooh/math/data-scientists.htm",
+          "jenis": "primer",
+          "tanggal_akses": "2026-11-01"
+        },
+        {
+          "judul": "O*NET OnLine 15-2051.00 Data Scientists",
+          "url": "https://www.onetonline.org/link/summary/15-2051.00",
+          "jenis": "primer",
+          "tanggal_akses": "2026-11-01"
+        }
+      ],
+      "status_verifikasi": "skor_final_berbasis_sumber_perlu_review_pengguna",
+      "skor_draf": {
+        "logika": 3,
+        "mat_stat": 4,
+        "visual": 3,
+        "ketelitian": 4,
+        "komunikasi": 4,
+        "keamanan": 1,
+        "infrastruktur": 1,
+        "data": 5
+      },
+      "alasan_skor_final": {
+        "logika": "[PENILAIAN] Relatif terhadap Data Scientist: kode lebih ringan (SQL dan skrip dasar). BLS Data Scientists: computer skills.",
+        "mat_stat": "[PENILAIAN] Satu tingkat di bawah Data Scientist. BLS Data Scientists: math skills (metode statistik).",
+        "visual": "O*NET 15-2051.00: DWA 'prepare graphics or other visual representations of information'; dashboard dan visualisasi adalah bagian pekerjaan analis [PENILAIAN pada tingkat].",
+        "ketelitian": "BLS Data Scientists: analytical skills (memeriksa dan menafsirkan temuan); pembersihan data [PENILAIAN pada tingkat].",
+        "komunikasi": "BLS Data Scientists: communication skills untuk menyampaikan hasil ke audiens teknis dan non-teknis.",
+        "keamanan": "Tidak disebut pada sumber yang dibaca.",
+        "infrastruktur": "Tidak disebut pada sumber yang dibaca.",
+        "data": "O*NET mencantumkan 15-2051.01 Business Intelligence Analysts sebagai spesialisasi di bawah Data Scientists; inti pekerjaan adalah mengolah data."
+      },
+      "tingkat_bukti_skor": "rendah (turunan dari Data Scientists; belum membaca profil O*NET 15-2051.01 Business Intelligence Analysts langsung)"
+    },
+    {
+      "id": "data_scientist",
+      "nama": "Data Scientist / ML Engineer",
+      "alias": [
+        "data scientist",
+        "data science",
+        "ml engineer",
+        "machine learning",
+        "ilmuwan data",
+        "ai engineer",
+        "ds"
+      ],
+      "deskripsi": "Membangun model prediktif dan machine learning dari data untuk menyelesaikan masalah bisnis atau riset.",
+      "atribut": {
+        "logika": 4,
+        "mat_stat": 5,
+        "visual": 2,
+        "ketelitian": 3,
+        "komunikasi": 4,
+        "keamanan": 1,
+        "infrastruktur": 2,
+        "data": 5
+      },
+      "skill": [
+        "Python",
+        "Statistik dan probabilitas",
+        "Aljabar linear",
+        "Machine learning (scikit-learn)",
+        "Evaluasi model",
+        "Feature engineering",
+        "SQL"
+      ],
+      "tools": [
+        "Python",
+        "Jupyter",
+        "pandas dan scikit-learn",
+        "TensorFlow atau PyTorch",
+        "Git"
+      ],
+      "roadmap": [
+        "Python dan matematika dasar (statistik, aljabar linear)",
+        "Analisis dan eksplorasi data",
+        "Algoritma machine learning klasik",
+        "Evaluasi model dan validasi",
+        "Deep learning dasar",
+        "Proyek end-to-end dan deployment sederhana"
+      ],
+      "portofolio": [
+        "Proyek klasifikasi atau regresi dengan evaluasi lengkap",
+        "Notebook eksperimen yang dapat direproduksi",
+        "Model yang di-deploy sebagai layanan sederhana"
+      ],
+      "sertifikasi": [],
+      "prospek": "Dibutuhkan di organisasi yang mengembangkan fitur berbasis data dan prediksi, dengan persaingan yang cenderung menuntut dasar matematika yang kuat.",
+      "sumber": [
+        {
+          "judul": "BLS Occupational Outlook Handbook: Data Scientists",
+          "url": "https://www.bls.gov/ooh/math/data-scientists.htm",
+          "jenis": "primer",
+          "tanggal_akses": "2026-11-01"
+        },
+        {
+          "judul": "O*NET OnLine 15-2051.00 Data Scientists",
+          "url": "https://www.onetonline.org/link/summary/15-2051.00",
+          "jenis": "primer",
+          "tanggal_akses": "2026-11-01"
+        }
+      ],
+      "status_verifikasi": "skor_final_berbasis_sumber_perlu_review_pengguna",
+      "skor_draf": {
+        "logika": 4,
+        "mat_stat": 5,
+        "visual": 1,
+        "ketelitian": 4,
+        "komunikasi": 3,
+        "keamanan": 1,
+        "infrastruktur": 2,
+        "data": 5
+      },
+      "alasan_skor_final": {
+        "logika": "BLS Data Scientists: computer skills (menulis kode, mengembangkan algoritma) dan logical-thinking skills; O*NET DWA 'write computer programming code'.",
+        "mat_stat": "BLS Data Scientists: math skills (metode statistik) dan perancangan model statistik; O*NET tugas 'apply sampling techniques'.",
+        "visual": "BLS Data Scientists: memakai alat data visualization; O*NET DWA 'prepare graphics or other visual representations of information'.",
+        "ketelitian": "BLS Data Scientists: analytical skills (memeriksa dan menafsirkan temuan) dan problem-solving pada pengumpulan dan pembersihan data.",
+        "komunikasi": "BLS Data Scientists: communication skills (menyampaikan hasil ke audiens teknis dan non-teknis); O*NET DWA 'present research results to others'.",
+        "keamanan": "Tidak disebut pada sumber yang dibaca.",
+        "infrastruktur": "O*NET 15-2051.00: teknologi Linux, Bash, shell script, Apache Spark, TensorFlow tercantum; bukan fokus.",
+        "data": "O*NET 15-2051.00: transformasi data mentah menjadi informasi bermakna; BLS: menggunakan alat analisis untuk mengekstrak wawasan dari data."
+      },
+      "tingkat_bukti_skor": "sedang (BLS OOH + tugas dan teknologi O*NET; profil knowledge/skill O*NET untuk okupasi ini belum tersedia)"
+    },
+    {
+      "id": "uiux",
+      "nama": "UI/UX Designer",
+      "alias": [
+        "ui ux",
+        "ui/ux",
+        "ux designer",
+        "ui designer",
+        "desainer ui",
+        "desainer antarmuka",
+        "product designer",
+        "user experience"
+      ],
+      "deskripsi": "Merancang pengalaman dan tampilan produk digital agar mudah dan nyaman digunakan, mulai dari riset, wireframe, prototipe, sampai uji kegunaan.",
+      "atribut": {
+        "logika": 3,
+        "mat_stat": 2,
+        "visual": 5,
+        "ketelitian": 4,
+        "komunikasi": 4,
+        "keamanan": 1,
+        "infrastruktur": 1,
+        "data": 3
+      },
+      "skill": [
+        "User research",
+        "Wireframing",
+        "Prototyping",
+        "Desain visual",
+        "Design system",
+        "Usability testing",
+        "Kolaborasi dengan developer"
+      ],
+      "tools": [
+        "Figma",
+        "FigJam",
+        "Miro",
+        "Photoshop/Illustrator"
+      ],
+      "roadmap": [
+        "Prinsip desain visual dan tipografi",
+        "Dasar UX (user research, user flow, information architecture)",
+        "Wireframe dan prototipe di Figma",
+        "Design system dan komponen",
+        "Usability testing dan iterasi",
+        "Studi kasus portofolio dari masalah nyata"
+      ],
+      "portofolio": [
+        "Studi kasus UX lengkap (riset sampai prototipe)",
+        "Redesign aplikasi atau situs yang sudah ada",
+        "Design system sederhana"
+      ],
+      "sertifikasi": [],
+      "prospek": "Dibutuhkan oleh perusahaan produk digital, agensi, dan startup. Studi kasus portofolio biasanya lebih menentukan daripada sertifikat.",
+      "sumber": [
+        {
+          "judul": "O*NET OnLine 15-1255.00 Web and Digital Interface Designers (Details)",
+          "url": "https://www.onetonline.org/link/details/15-1255.00",
+          "jenis": "primer",
+          "tanggal_akses": "2026-11-01"
+        }
+      ],
+      "status_verifikasi": "skor_final_berbasis_sumber_perlu_review_pengguna",
+      "skor_draf": {
+        "logika": 1,
+        "mat_stat": 1,
+        "visual": 5,
+        "ketelitian": 4,
+        "komunikasi": 5,
+        "keamanan": 0,
+        "infrastruktur": 0,
+        "data": 2
+      },
+      "alasan_skor_final": {
+        "logika": "O*NET 15-1255.00: Programming 56 dan Complex Problem Solving 60; tugas 'write supporting code' 78. Catatan: okupasi O*NET menggabungkan desain dan pengembangan antarmuka, sehingga untuk peran desain murni nilainya bisa lebih rendah.",
+        "mat_stat": "O*NET 15-1255.00: Mathematics (skill) 35 dan Mathematics (knowledge) 35.",
+        "visual": "O*NET 15-1255.00: Thinking Creatively 83 dan tugas 'develop new visual design concepts' 75; deskripsi okupasi menekankan estetika dan desain antarmuka.",
+        "ketelitian": "O*NET 15-1255.00: 67% responden menilai 'Importance of Being Exact or Accurate' = Extremely important; tugas 'identify problems uncovered by testing' 83.",
+        "komunikasi": "O*NET 15-1255.00: Communicating with Supervisors, Peers, or Subordinates 70; Interpreting the Meaning of Information for Others 77; 81% menjawab kerja dalam tim Extremely important.",
+        "keamanan": "O*NET 15-1255.00: hanya muncul sebagai pertimbangan privasi pada tugas perencanaan desain (54); tidak ada knowledge/skill keamanan.",
+        "infrastruktur": "O*NET 15-1255.00: Equipment Maintenance 6 dan Installation 0; hanya tugas 'communicate with network personnel or hosting agencies' (64).",
+        "data": "O*NET 15-1255.00: Analyzing Data or Information 78 (aktivitas kerja umum IT) dan tugas 'conduct user research and analyze user feedback' 70; diturunkan ke 3 karena bukan analisis data murni [PENILAIAN pada penurunan]."
+      },
+      "tingkat_bukti_skor": "kuat (nilai numerik O*NET)"
+    },
+    {
+      "id": "cybersecurity",
+      "nama": "Cybersecurity Specialist",
+      "alias": [
+        "cybersecurity",
+        "cyber security",
+        "keamanan siber",
+        "security analyst",
+        "pentester",
+        "penetration tester",
+        "ethical hacker",
+        "soc analyst",
+        "hacker"
+      ],
+      "deskripsi": "Melindungi sistem, jaringan, dan data dari ancaman: deteksi, analisis insiden, dan uji penetrasi.",
+      "atribut": {
+        "logika": 3,
+        "mat_stat": 2,
+        "visual": 1,
+        "ketelitian": 4,
+        "komunikasi": 3,
+        "keamanan": 5,
+        "infrastruktur": 4,
+        "data": 2
+      },
+      "skill": [
+        "Dasar jaringan",
+        "Linux",
+        "Kriptografi dasar",
+        "OWASP Top 10",
+        "Analisis log",
+        "Manajemen kerentanan",
+        "Scripting"
+      ],
+      "tools": [
+        "Wireshark",
+        "Nmap",
+        "Burp Suite",
+        "Kali Linux",
+        "SIEM"
+      ],
+      "roadmap": [
+        "Dasar jaringan dan Linux",
+        "Dasar pemrograman dan scripting",
+        "Konsep keamanan (CIA, kriptografi, autentikasi)",
+        "Keamanan web (OWASP) dan latihan di lab legal",
+        "Analisis log dan respons insiden",
+        "CTF dan proyek lab keamanan"
+      ],
+      "portofolio": [
+        "Write-up CTF atau lab keamanan legal",
+        "Laporan penetration test di lingkungan latihan",
+        "Proyek skrip otomasi keamanan"
+      ],
+      "sertifikasi": [
+        "CompTIA Security+"
+      ],
+      "prospek": "Kebutuhan terus ada di organisasi yang menyimpan data penting, seperti perbankan dan layanan publik, dengan tuntutan keahlian dasar yang kuat.",
+      "sumber": [
+        {
+          "judul": "My Next Move 15-1212.00 Information Security Analysts",
+          "url": "https://www.mynextmove.org/profile/summary/15-1212.00",
+          "jenis": "primer",
+          "tanggal_akses": "2026-11-01"
+        },
+        {
+          "judul": "WVU Careers: Information Security Analysts (ringkasan O*NET)",
+          "url": "https://www.static.wvu.edu/academics/careers/information-security-analysts",
+          "jenis": "sekunder",
+          "tanggal_akses": "2026-11-01"
+        }
+      ],
+      "status_verifikasi": "skor_final_berbasis_sumber_perlu_review_pengguna",
+      "skor_draf": {
+        "logika": 4,
+        "mat_stat": 3,
+        "visual": 0,
+        "ketelitian": 5,
+        "komunikasi": 3,
+        "keamanan": 5,
+        "infrastruktur": 4,
+        "data": 2
+      },
+      "alasan_skor_final": {
+        "logika": "My Next Move 15-1212.00: skill 'figuring out how a system should work and how changes will affect it'; tugas enkripsi dan firewall; teknologi Bash (Hot Technology).",
+        "mat_stat": "My Next Move 15-1212.00: tidak ada knowledge Mathematics pada daftar; tugas 'encrypt data transmissions' menyiratkan kriptografi dasar.",
+        "visual": "My Next Move 15-1212.00: tidak ada knowledge/skill visual; hanya 'multimedia' pada daftar knowledge.",
+        "ketelitian": "My Next Move 15-1212.00: tugas 'perform risk assessments and tests' dan 'review violations of computer security procedures'. Attention to Detail tidak terbaca pada profil, sehingga 4 [PENILAIAN pada tingkat].",
+        "komunikasi": "My Next Move 15-1212.00: ability 'listen and understand what people say'; WVU: Speech Clarity; tugas melatih pengguna dan mendiskusikan pelanggaran.",
+        "keamanan": "My Next Move 15-1212.00 dan WVU: knowledge Public Safety and Security; deskripsi: merencanakan, menerapkan, dan memantau langkah keamanan.",
+        "infrastruktur": "My Next Move dan WVU: knowledge Computers and Electronics dan Telecommunications; tugas firewall dan jaringan.",
+        "data": "My Next Move 15-1212.00: tugas 'monitor use of data files' dan analisis log; tidak ada knowledge data/statistik [PENILAIAN pada tingkat]."
+      },
+      "tingkat_bukti_skor": "sedang (daftar knowledge/skill O*NET tanpa angka)"
+    },
+    {
+      "id": "network_cloud_devops",
+      "nama": "Network / Cloud / DevOps Engineer",
+      "alias": [
+        "network engineer",
+        "devops",
+        "cloud engineer",
+        "engineer jaringan",
+        "sre",
+        "network",
+        "cloud",
+        "jaringan komputer"
+      ],
+      "deskripsi": "Membangun dan mengelola jaringan, server, dan infrastruktur cloud, serta mengotomatiskan proses rilis perangkat lunak.",
+      "atribut": {
+        "logika": 3,
+        "mat_stat": 1,
+        "visual": 0,
+        "ketelitian": 3,
+        "komunikasi": 3,
+        "keamanan": 2,
+        "infrastruktur": 5,
+        "data": 2
+      },
+      "skill": [
+        "Jaringan (TCP/IP, routing)",
+        "Linux",
+        "Scripting",
+        "Containerisasi (Docker)",
+        "CI/CD",
+        "Dasar cloud",
+        "Monitoring"
+      ],
+      "tools": [
+        "Linux",
+        "Docker",
+        "Cisco Packet Tracer",
+        "GitHub Actions/GitLab CI",
+        "Penyedia cloud (AWS/GCP/Azure)"
+      ],
+      "roadmap": [
+        "Dasar jaringan (TCP/IP, DNS, routing)",
+        "Linux dan command line",
+        "Scripting (Bash/Python)",
+        "Docker dan CI/CD",
+        "Dasar cloud dan infrastructure as code",
+        "Monitoring dan proyek deployment end-to-end"
+      ],
+      "portofolio": [
+        "Simulasi jaringan di Packet Tracer",
+        "Pipeline CI/CD untuk aplikasi sederhana",
+        "Deployment aplikasi di cloud dengan dokumentasi"
+      ],
+      "sertifikasi": [
+        "Cisco CCNA",
+        "CompTIA Network+",
+        "AWS Certified Cloud Practitioner"
+      ],
+      "prospek": "Dibutuhkan oleh perusahaan yang mengoperasikan layanan online dan infrastruktur sendiri, dengan peran yang bergeser ke otomasi dan cloud.",
+      "sumber": [
+        {
+          "judul": "BLS Occupational Outlook Handbook: Network and Computer Systems Administrators",
+          "url": "https://www.bls.gov/ooh/computer-and-information-technology/network-and-computer-systems-administrators.htm",
+          "jenis": "primer",
+          "tanggal_akses": "2026-11-01"
+        },
+        {
+          "judul": "O*NET OnLine 15-1252.00 Software Developers (Summary)",
+          "url": "https://www.onetonline.org/link/summary/15-1252.00",
+          "jenis": "primer",
+          "tanggal_akses": "2026-11-01"
+        }
+      ],
+      "status_verifikasi": "skor_final_berbasis_sumber_perlu_review_pengguna",
+      "skor_draf": {
+        "logika": 3,
+        "mat_stat": 1,
+        "visual": 0,
+        "ketelitian": 4,
+        "komunikasi": 3,
+        "keamanan": 3,
+        "infrastruktur": 5,
+        "data": 1
+      },
+      "alasan_skor_final": {
+        "logika": "BLS NCSA: butuh analytical skills; O*NET 15-1252.00 mencantumkan DevOps Engineer dan Infrastructure Engineer sebagai judul sampel okupasi pemrograman.",
+        "mat_stat": "Tidak disebut pada bagian BLS yang terbaca.",
+        "visual": "Tidak disebut.",
+        "ketelitian": "BLS NCSA: analytical skills untuk menjaga jaringan dan sistem andal; kualitas 'detail oriented' tidak tertulis pada bagian yang terbaca, sehingga 3.",
+        "komunikasi": "BLS NCSA: berkolaborasi dengan pekerja IT lain dan staf non-IT; sebagian memberi dukungan teknis kepada pengguna.",
+        "keamanan": "[PENILAIAN] Rincian keamanan tidak terbaca pada halaman BLS; ditetapkan sebagai pekerjaan pendukung.",
+        "infrastruktur": "BLS NCSA: menginstal, mengonfigurasi, dan memelihara jaringan dan sistem komputer organisasi.",
+        "data": "[PENILAIAN] BLS: mengevaluasi performa jaringan dan sistem (monitoring); bukan analisis data murni."
+      },
+      "tingkat_bukti_skor": "rendah-sedang (BLS OOH hanya deskripsi umum; O*NET untuk okupasi ini belum dibaca; sebagian skor penilaian penulis)"
+    },
+    {
+      "id": "qa_tester",
+      "nama": "QA Tester",
+      "alias": [
+        "qa",
+        "qa tester",
+        "quality assurance",
+        "penguji perangkat lunak",
+        "software tester",
+        "qa engineer",
+        "tester"
+      ],
+      "deskripsi": "Memastikan kualitas perangkat lunak melalui perancangan skenario uji, pengujian manual maupun otomatis, dan pelaporan bug.",
+      "atribut": {
+        "logika": 3,
+        "mat_stat": 1,
+        "visual": 1,
+        "ketelitian": 5,
+        "komunikasi": 4,
+        "keamanan": 2,
+        "infrastruktur": 1,
+        "data": 1
+      },
+      "skill": [
+        "Teknik pengujian",
+        "Penulisan test case",
+        "Bug reporting",
+        "SQL dasar",
+        "Otomasi uji dasar",
+        "Pemahaman SDLC"
+      ],
+      "tools": [
+        "Jira/Trello",
+        "Postman",
+        "Selenium atau Playwright",
+        "Spreadsheet/test management"
+      ],
+      "roadmap": [
+        "Konsep pengujian dan SDLC",
+        "Menulis test case dan bug report",
+        "Pengujian API dengan Postman",
+        "SQL dasar",
+        "Otomasi uji dasar (Selenium/Playwright)",
+        "Proyek: uji aplikasi nyata dan dokumentasikan hasilnya"
+      ],
+      "portofolio": [
+        "Dokumen test plan dan test case untuk aplikasi nyata",
+        "Laporan bug yang terdokumentasi",
+        "Skrip otomasi uji sederhana"
+      ],
+      "sertifikasi": [
+        "ISTQB Foundation Level"
+      ],
+      "prospek": "Dibutuhkan oleh tim pengembang perangkat lunak, dan sering menjadi pintu masuk karier ke bidang pengembangan atau otomasi.",
+      "sumber": [
+        {
+          "judul": "BLS Occupational Outlook Handbook: Software Developers, QA Analysts, and Testers",
+          "url": "https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm",
+          "jenis": "primer",
+          "tanggal_akses": "2026-11-01"
+        },
+        {
+          "judul": "CareerFitter: Software QA Analysts and Testers (data turunan O*NET)",
+          "url": "https://www.careerfitter.com/career-research/software-quality-assurance-analysts-&-testers",
+          "jenis": "sekunder",
+          "tanggal_akses": "2026-11-01"
+        }
+      ],
+      "status_verifikasi": "skor_final_berbasis_sumber_perlu_review_pengguna",
+      "skor_draf": {
+        "logika": 3,
+        "mat_stat": 1,
+        "visual": 1,
+        "ketelitian": 5,
+        "komunikasi": 4,
+        "keamanan": 2,
+        "infrastruktur": 1,
+        "data": 1
+      },
+      "alasan_skor_final": {
+        "logika": "BLS OOH: analytical skills (menilai kebutuhan pengguna); CareerFitter (turunan O*NET): Analytical Thinking 89%. Pengujian manual umumnya tidak mensyaratkan coding.",
+        "mat_stat": "Tidak disebut pada kualitas penting BLS.",
+        "visual": "BLS OOH: memeriksa error dan masalah usability; tidak ada kualitas visual-desain.",
+        "ketelitian": "BLS OOH: detail oriented; CareerFitter (turunan O*NET): Attention to Detail 98% dan Importance of Being Exact 86%.",
+        "komunikasi": "BLS OOH: communication skills dan interpersonal skills; CareerFitter: Work With Work Group or Team 86%.",
+        "keamanan": "[PENILAIAN] BLS menyebut kebutuhan penguji untuk perangkat lunak keamanan, bukan fokus utama.",
+        "infrastruktur": "Tidak disebut.",
+        "data": "BLS OOH: mendokumentasikan dan melacak defect; tidak ada analisis data."
+      },
+      "tingkat_bukti_skor": "sedang (BLS OOH + data turunan O*NET dari sumber sekunder)"
+    },
+    {
+      "id": "it_support_sysadmin",
+      "nama": "IT Support / System Administrator",
+      "alias": [
+        "it support",
+        "helpdesk",
+        "help desk",
+        "sysadmin",
+        "system administrator",
+        "admin sistem",
+        "teknisi it",
+        "support it"
+      ],
+      "deskripsi": "Menjaga perangkat, jaringan lokal, akun, dan layanan TI organisasi tetap berjalan serta membantu pengguna menyelesaikan masalah teknis.",
+      "atribut": {
+        "logika": 2,
+        "mat_stat": 1,
+        "visual": 0,
+        "ketelitian": 3,
+        "komunikasi": 5,
+        "keamanan": 1,
+        "infrastruktur": 4,
+        "data": 0
+      },
+      "skill": [
+        "Troubleshooting",
+        "Windows dan Linux",
+        "Jaringan dasar",
+        "Manajemen akun dan server",
+        "Dokumentasi",
+        "Layanan pengguna"
+      ],
+      "tools": [
+        "Windows Server / Active Directory",
+        "Linux",
+        "Sistem tiket (misalnya Jira Service Management)",
+        "Remote desktop"
+      ],
+      "roadmap": [
+        "Dasar perangkat keras dan sistem operasi",
+        "Jaringan dasar",
+        "Troubleshooting dan layanan pengguna",
+        "Administrasi Windows/Linux dan manajemen akun",
+        "Scripting dasar untuk otomasi",
+        "Dokumentasi prosedur dan lab jaringan lokal"
+      ],
+      "portofolio": [
+        "Lab jaringan lokal atau virtual server",
+        "Dokumentasi prosedur troubleshooting",
+        "Skrip otomasi tugas admin"
+      ],
+      "sertifikasi": [
+        "CompTIA A+",
+        "Google IT Support Certificate"
+      ],
+      "prospek": "Dibutuhkan di hampir semua organisasi yang memiliki perangkat dan jaringan, serta sering menjadi titik awal menuju peran infrastruktur atau keamanan.",
+      "sumber": [
+        {
+          "judul": "BLS Occupational Outlook Handbook: Computer Support Specialists",
+          "url": "https://www.bls.gov/ooh/computer-and-information-technology/computer-support-specialists.htm",
+          "jenis": "primer",
+          "tanggal_akses": "2026-11-01"
+        },
+        {
+          "judul": "My Next Move 15-1232.00 Computer User Support Specialists",
+          "url": "https://www.mynextmove.org/profile/bright/15-1232.00",
+          "jenis": "primer",
+          "tanggal_akses": "2026-11-01"
+        },
+        {
+          "judul": "CareerFitter: Computer User Support Specialists (data turunan O*NET)",
+          "url": "https://www.careerfitter.com/career-research/computer-user-support-specialists",
+          "jenis": "sekunder",
+          "tanggal_akses": "2026-11-01"
+        }
+      ],
+      "status_verifikasi": "skor_final_berbasis_sumber_perlu_review_pengguna",
+      "skor_draf": {
+        "logika": 2,
+        "mat_stat": 1,
+        "visual": 0,
+        "ketelitian": 3,
+        "komunikasi": 4,
+        "keamanan": 2,
+        "infrastruktur": 4,
+        "data": 0
+      },
+      "alasan_skor_final": {
+        "logika": "BLS Computer Support Specialists: problem-solving skills; tidak ada pemrograman pada kualitas penting.",
+        "mat_stat": "Tidak disebut.",
+        "visual": "Tidak disebut.",
+        "ketelitian": "BLS: mendokumentasikan deskripsi masalah pelanggan; CareerFitter (turunan O*NET): Problem Sensitivity 66%.",
+        "komunikasi": "BLS: listening, speaking, writing, dan customer-service skills; My Next Move 15-1232.00: knowledge Customer Service, skill listening.",
+        "keamanan": "Tidak disebut pada sumber yang dibaca.",
+        "infrastruktur": "BLS: menyiapkan atau memperbaiki perangkat dan troubleshooting jaringan; My Next Move: knowledge Telecommunications.",
+        "data": "Tidak disebut."
+      },
+      "tingkat_bukti_skor": "sedang (BLS OOH + profil My Next Move 15-1232.00)"
+    }
+  ]
+}

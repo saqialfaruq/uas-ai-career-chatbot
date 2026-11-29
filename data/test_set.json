@@ -1,0 +1,75 @@
+{
+  "_meta": {
+    "versi": "0.1",
+    "catatan": "Data uji TERPISAH dari data latih. Jumlah awal 52 kalimat; target akhir 60-100. Jangan menyalin kalimat dari intents.json. Kolom 'jenis': normal, slang, typo, ambigu, di_luar_topik. Untuk jenis 'ambigu', 'diharapkan' menyatakan intent yang paling masuk akal (atau 'klarifikasi' bila sistem sebaiknya bertanya balik)."
+  },
+  "samples": [
+    {"teks": "hai, boleh tanya sesuatu?", "diharapkan": "sapaan", "jenis": "normal"},
+    {"teks": "pagi kak", "diharapkan": "sapaan", "jenis": "slang"},
+    {"teks": "haloo bot", "diharapkan": "sapaan", "jenis": "typo"},
+
+    {"teks": "kamu ini sebenarnya apa dan buat apa", "diharapkan": "tentang_bot", "jenis": "normal"},
+    {"teks": "kamu bisa bantu aku soal apa aja sih", "diharapkan": "tentang_bot", "jenis": "slang"},
+    {"teks": "apa saja kemampuan chatbot ini", "diharapkan": "tentang_bot", "jenis": "normal"},
+
+    {"teks": "tolong bantu aku cari karier IT yang pas", "diharapkan": "mulai_konsultasi", "jenis": "normal"},
+    {"teks": "aku mau konsul soal karir di it", "diharapkan": "mulai_konsultasi", "jenis": "typo"},
+    {"teks": "tes minat bakat dong", "diharapkan": "mulai_konsultasi", "jenis": "slang"},
+
+    {"teks": "backend developer tuh ngerjain apa aja", "diharapkan": "gambaran_karier", "jenis": "slang"},
+    {"teks": "jelasin tentang karier qa tester", "diharapkan": "gambaran_karier", "jenis": "normal"},
+    {"teks": "cyber security itu kerjanya gimana", "diharapkan": "gambaran_karier", "jenis": "typo"},
+
+    {"teks": "apa bedanya data analyst dengan data scientist", "diharapkan": "bandingkan_karier", "jenis": "normal"},
+    {"teks": "backend sama frontend lebih sulit yang mana", "diharapkan": "bandingkan_karier", "jenis": "slang"},
+    {"teks": "ui/ux designer dan frontend developer bedanya di mana", "diharapkan": "bandingkan_karier", "jenis": "normal"},
+
+    {"teks": "aku belum ngerti minatku sebenernya apa", "diharapkan": "belum_tahu_minat", "jenis": "slang"},
+    {"teks": "bingung mau pilih bidang yang mana", "diharapkan": "belum_tahu_minat", "jenis": "normal"},
+    {"teks": "gak tau passion aku di it apa", "diharapkan": "belum_tahu_minat", "jenis": "slang"},
+
+    {"teks": "gimana prospek karier data scientist ke depan", "diharapkan": "prospek_kerja", "jenis": "normal"},
+    {"teks": "lowongan backend developer banyak ga sih", "diharapkan": "prospek_kerja", "jenis": "slang"},
+    {"teks": "peluang kerja devops di indonesia gimana", "diharapkan": "prospek_kerja", "jenis": "normal"},
+
+    {"teks": "kemampuan apa yang perlu aku punya buat jadi frontend", "diharapkan": "skill_dibutuhkan", "jenis": "normal"},
+    {"teks": "skill buat jadi ui ux apa aja ya", "diharapkan": "skill_dibutuhkan", "jenis": "slang"},
+    {"teks": "apa syarat kemampuan menjadi cybersecurity", "diharapkan": "skill_dibutuhkan", "jenis": "normal"},
+
+    {"teks": "kalau mau jadi data analyst belajarnya mulai dari mana", "diharapkan": "roadmap_belajar", "jenis": "normal"},
+    {"teks": "tolong kasih roadmap belajar backend", "diharapkan": "roadmap_belajar", "jenis": "normal"},
+    {"teks": "urutan belajar devops buat pemula gimana", "diharapkan": "roadmap_belajar", "jenis": "slang"},
+
+    {"teks": "bahasa pemrograman yang dipakai data scientist apa", "diharapkan": "bahasa_tools", "jenis": "normal"},
+    {"teks": "tools desain buat ui ux apa yang populer", "diharapkan": "bahasa_tools", "jenis": "normal"},
+    {"teks": "backend biasanya pake framework apa", "diharapkan": "bahasa_tools", "jenis": "slang"},
+
+    {"teks": "proyek apa yang bagus buat portofolio backend", "diharapkan": "portofolio_magang", "jenis": "normal"},
+    {"teks": "cara nyari magang buat anak informatika", "diharapkan": "portofolio_magang", "jenis": "slang"},
+    {"teks": "portofolio ui ux isinya apa aja", "diharapkan": "portofolio_magang", "jenis": "normal"},
+
+    {"teks": "ada sertifikat resmi buat cybersecurity ga", "diharapkan": "sertifikasi", "jenis": "slang"},
+    {"teks": "sertifikasi apa yang direkomendasikan buat network", "diharapkan": "sertifikasi", "jenis": "normal"},
+    {"teks": "perlu sertifikat buat melamar jadi it support", "diharapkan": "sertifikasi", "jenis": "normal"},
+
+    {"teks": "tolong ulang tesnya dari nol", "diharapkan": "reset_ulang", "jenis": "normal"},
+    {"teks": "salah pencet, mau ganti jawaban sebelumnya", "diharapkan": "reset_ulang", "jenis": "slang"},
+    {"teks": "reset ya", "diharapkan": "reset_ulang", "jenis": "normal"},
+
+    {"teks": "terima kasih banyak atas bantuannya", "diharapkan": "terima_kasih_penutup", "jenis": "normal"},
+    {"teks": "oke makasih ya bot", "diharapkan": "terima_kasih_penutup", "jenis": "slang"},
+    {"teks": "thx udah ngebantu", "diharapkan": "terima_kasih_penutup", "jenis": "slang"},
+
+    {"teks": "cuaca di jakarta hari ini gimana", "diharapkan": "fallback", "jenis": "di_luar_topik"},
+    {"teks": "resep nasi goreng yang enak dong", "diharapkan": "fallback", "jenis": "di_luar_topik"},
+    {"teks": "siapa presiden pertama indonesia", "diharapkan": "fallback", "jenis": "di_luar_topik"},
+    {"teks": "harga laptop gaming sekarang berapa", "diharapkan": "fallback", "jenis": "di_luar_topik"},
+    {"teks": "bantuin kerjain tugas matematika diskrit", "diharapkan": "fallback", "jenis": "di_luar_topik"},
+    {"teks": "kamu suka musik apa", "diharapkan": "fallback", "jenis": "di_luar_topik"},
+    {"teks": "berapa kurs dolar hari ini", "diharapkan": "fallback", "jenis": "di_luar_topik"},
+    {"teks": "asdfgh qwerty", "diharapkan": "fallback", "jenis": "di_luar_topik"},
+
+    {"teks": "da itu apa", "diharapkan": "klarifikasi", "jenis": "ambigu"},
+    {"teks": "belajar dari mana ya", "diharapkan": "klarifikasi", "jenis": "ambigu"}
+  ]
+}

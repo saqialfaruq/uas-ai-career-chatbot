@@ -1,0 +1,16 @@
+# DEMO SINTETIS: ditulis oleh pembuat sistem hanya untuk menguji alur impor dan evaluasi. BUKAN data teman, jangan dipakai sebagai hasil.
+A1: haloo kak, boleh nanya?
+A2: kamu bisa bantuin apa aja sih
+A3: tolong carikan karier it yg cocok sm aku dong
+A4: data analyst tuh ngapain aja sehari2?
+A5: beda frontend dgn backend apa ya
+A6: aku blm tau minat aku di it apa
+A7: devops masih banyak lowongannya ga
+A8: skill yg hrs dikuasai buat jd frontend apa aja
+A9: mau belajar backend dari nol enaknya mulai dr mana
+A10: mobile dev pake bahasa apa
+A11: projek apa buat portofolio frontnd
+A12: sertifikat devops yg bagus apa
+A13: salah jawab nih, ulang dari awal ya
+A14: oke makasi banyak ya infonya
+A15: resep ayam goreng crispy gimana
